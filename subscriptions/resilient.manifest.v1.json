@@ -1,31 +1,31 @@
 {
-  "artifact_hash": "4a25890929e857219b0055342c0d993daa4dba3f36d495cbb1c9b9cdecc8fa6e",
+  "artifact_hash": "8bf9b40b96ff136cbb80a58167b58a4738a99b96d3b28323d194ec2cd1749ec9",
   "by_protocol": {
     "trojan": 12,
-    "vless": 32
+    "vless": 31
   },
   "by_source": {
-    "configforge-vless": 1,
     "farid-iran-trojan-probationary": 12,
     "iboxz-vless-probationary": 30,
     "raydikal-verified": 1
   },
   "by_transport_family": {
     "trojan:tcp:none": 1,
-    "trojan:ws:tls": 11,
+    "trojan:tcp:tls": 1,
+    "trojan:ws:tls": 10,
     "vless:grpc:none": 1,
     "vless:grpc:reality": 2,
     "vless:grpc:tls": 3,
-    "vless:tcp:none": 2,
-    "vless:tcp:reality": 17,
+    "vless:tcp:none": 3,
+    "vless:tcp:reality": 15,
     "vless:tcp:tls": 2,
     "vless:ws:tls": 5
   },
-  "created_at": "2026-11-29T01:57:58.378358+00:00",
+  "created_at": "2026-11-29T10:11:49.464206+00:00",
   "notice": "Recent TCP-reachability evidence from the validator origin with anti-concentration selection; not an end-to-end or Iran-availability guarantee.",
-  "reachable_count": 60,
+  "reachable_count": 61,
   "schema_version": 1,
-  "selected_count": 44,
+  "selected_count": 43,
   "selection": {
     "endpoint_limit": 1,
     "input_order": "repository stability score then latest successful TCP latency",
@@ -33,7 +33,10 @@
     "max_source_share": 0.5,
     "max_transport_family_share": 0.5
   },
-  "snapshot_id": "20261129T015758Z-4a25890929e8",
-  "source_errors": {},
+  "snapshot_id": "20261129T101149Z-8bf9b40b96ff",
+  "source_errors": {
+    "ebrasha-trojan-probationary": "SOURCE_HTTP_404",
+    "farid-iran-vless-probationary": "SOURCE_TOO_LARGE"
+  },
   "tier": "tcp-reachable-diverse-v1"
 }
