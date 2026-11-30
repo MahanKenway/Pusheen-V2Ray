@@ -33,6 +33,25 @@
     },
     {
       "network": "tcp",
+      "password": "humanity",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "tag": "outage-6fb848cdc403df01",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.calmlunch.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.calmlunch.com"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "172.64.150.28",
       "server_port": 443,
       "tag": "outage-7395d76abc45c63f",
@@ -84,25 +103,6 @@
           "Host": "nl1.xnetaro.ir"
         },
         "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "password": "humanity",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "tag": "outage-c13545b25abe02d2",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ignitelimit.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.ignitelimit.com"
-        },
-        "path": "/assignment",
         "type": "ws"
       },
       "type": "trojan"
@@ -231,25 +231,6 @@
     },
     {
       "network": "tcp",
-      "server": "chatgpt.com",
-      "server_port": 443,
-      "tag": "outage-7d590772c1b134a0",
-      "tls": {
-        "enabled": true,
-        "server_name": "sinavm2.soft10.ir"
-      },
-      "transport": {
-        "headers": {
-          "Host": "sinavm2.soft10.ir"
-        },
-        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30"
-    },
-    {
-      "network": "tcp",
       "password": "lDU6Jpl4nSXA-x4sWmb1LQ",
       "server": "ipfast.kingmna.com",
       "server_port": 443,
@@ -289,10 +270,10 @@
       "interval": "10m",
       "outbounds": [
         "outage-17fa1cf621051cd5",
+        "outage-6fb848cdc403df01",
         "outage-7395d76abc45c63f",
         "outage-eefab8744af447e3",
         "outage-bc1b8c37b73e3a21",
-        "outage-c13545b25abe02d2",
         "outage-da032ca41aa22344",
         "outage-e61ff53171ece157",
         "outage-300eb6dbb7c4c2cf",
@@ -300,7 +281,6 @@
         "outage-701619474d241e38",
         "outage-d7d82aaf4025d413",
         "outage-94db97c41ac46344",
-        "outage-7d590772c1b134a0",
         "outage-3ca036ecf799c48b",
         "outage-ae3f687b15fe3b62",
         "outage-9cac9ad6c7a1f3d5"

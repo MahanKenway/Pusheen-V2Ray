@@ -48,6 +48,30 @@
       "tag": "resilient-17fa1cf621051cd5"
     },
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "188.114.97.6",
+            "password": "humanity",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "www.calmlunch.com"
+        },
+        "wsSettings": {
+          "path": "/assignment"
+        }
+      },
+      "tag": "resilient-6fb848cdc403df01"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -123,30 +147,6 @@
         }
       },
       "tag": "resilient-bc1b8c37b73e3a21"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "188.114.97.6",
-            "password": "humanity",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "www.ignitelimit.com"
-        },
-        "wsSettings": {
-          "path": "/assignment"
-        }
-      },
-      "tag": "resilient-c13545b25abe02d2"
     },
     {
       "protocol": "vless",
@@ -440,35 +440,6 @@
       "tag": "resilient-9f425d0405367f36"
     },
     {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "chatgpt.com",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "55b3fd10-3658-40a2-8951-ec90932d1d30"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "sinavm2.soft10.ir"
-        },
-        "wsSettings": {
-          "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM"
-        }
-      },
-      "tag": "resilient-7d590772c1b134a0"
-    },
-    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -559,6 +530,35 @@
         "security": "none"
       },
       "tag": "resilient-9cac9ad6c7a1f3d5"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "51.158.206.8",
+            "port": 23576,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "serverName": "fuck.rkn",
+          "shortId": "01"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-53cdad559c8c5e40"
     },
     {
       "protocol": "trojan",
@@ -702,6 +702,36 @@
       "settings": {
         "vnext": [
           {
+            "address": "78.159.240.11",
+            "port": 445,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "37af0181-5598-4aad-a040-d926bcb65757"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": "grpc"
+        },
+        "network": "grpc",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "serverName": "passport.yandex.ru"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-48974556428474bd"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "fr-free.fastestrelay.com",
             "port": 443,
             "users": [
@@ -776,56 +806,6 @@
         "security": "reality"
       },
       "tag": "resilient-12fad0b019751f40"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "51.44.53.9",
-            "port": 22223,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-daa695e4acafca1a"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "147.45.45.194",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "639b131f-d0f3-460c-aa17-423047f8a5df"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "-P8DgKISSG4jnLuj6ihZDqZs1_zt-juBrhVhTylHiAo",
-          "serverName": "finb2.mcufa.pro"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-3431ffb5b4bf5955"
     },
     {
       "protocol": "vless",
@@ -1170,6 +1150,33 @@
         "security": "reality"
       },
       "tag": "resilient-1b2423c4fc002391"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "165.231.193.54",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "0173d52e-8e1b-4681-831e-11529677b72f"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "api-6b04608f.adhil.uk"
+        }
+      },
+      "tag": "resilient-7b7d01ece561a2ea"
     },
     {
       "protocol": "trojan",
