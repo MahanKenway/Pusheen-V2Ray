@@ -33,6 +33,25 @@
     },
     {
       "network": "tcp",
+      "server": "172.64.150.28",
+      "server_port": 443,
+      "tag": "outage-7395d76abc45c63f",
+      "tls": {
+        "enabled": true,
+        "server_name": "freeceshi6.frii.site"
+      },
+      "transport": {
+        "headers": {
+          "Host": "freeceshi6.frii.site"
+        },
+        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    },
+    {
+      "network": "tcp",
       "password": "humanity",
       "server": "104.18.35.86",
       "server_port": 443,
@@ -71,19 +90,19 @@
     },
     {
       "network": "tcp",
-      "password": "mitivpn",
-      "server": "199.232.78.160",
+      "password": "humanity",
+      "server": "188.114.97.6",
       "server_port": 443,
-      "tag": "outage-1d564b564c27bef7",
+      "tag": "outage-c13545b25abe02d2",
       "tls": {
         "enabled": true,
-        "server_name": "ssl.fastly.com"
+        "server_name": "www.ignitelimit.com"
       },
       "transport": {
         "headers": {
-          "Host": "ssl.fastly.com"
+          "Host": "www.ignitelimit.com"
         },
-        "path": "/---@GHOFLSHCAN---@GHOFLSHCAN/---@GHOFLSHCAN---@GHOFLSHCAN/---@GHOFLSHCAN---@GHOFLSHCAN/D-e1i@GHOFLSHCAN---@GHOFLSHCAN/---@GHOFLSHCAN---@GHOFLSHCAN/---@GHOFLSHCAN---@GHOFLSHCAN",
+        "path": "/assignment",
         "type": "ws"
       },
       "type": "trojan"
@@ -106,25 +125,6 @@
       },
       "type": "vless",
       "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
-    },
-    {
-      "network": "tcp",
-      "password": "humanity",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "tag": "outage-99af2a53e507a43d",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.pleadcourt.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.pleadcourt.org"
-        },
-        "path": "/assignment",
-        "type": "ws"
-      },
-      "type": "trojan"
     },
     {
       "network": "tcp",
@@ -250,25 +250,6 @@
     },
     {
       "network": "tcp",
-      "server": "lingering-boat-0b47.vpnetwork3567.workers.dev",
-      "server_port": 443,
-      "tag": "outage-93df46a111743980",
-      "tls": {
-        "enabled": true,
-        "server_name": "lingering-boat-0b47.vpnetwork3567.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "lingering-boat-0b47.vpnetwork3567.workers.dev"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784"
-    },
-    {
-      "network": "tcp",
       "password": "lDU6Jpl4nSXA-x4sWmb1LQ",
       "server": "ipfast.kingmna.com",
       "server_port": 443,
@@ -287,17 +268,20 @@
       "type": "trojan"
     },
     {
-      "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "server": "31.76.93.112",
+      "password": "nCKwZIFgBH",
+      "server": "gary04.1688848.xyz",
+      "server_port": 22508,
+      "tag": "outage-ae3f687b15fe3b62",
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "64.227.35.235",
       "server_port": 443,
-      "tag": "outage-0617ee951b8abf61",
-      "tls": {
-        "enabled": true,
-        "server_name": "m47.scan-cdn.com"
-      },
+      "tag": "outage-9cac9ad6c7a1f3d5",
       "type": "vless",
-      "uuid": "d7121b33-e335-4921-bb00-4c0b157e7fc1"
+      "uuid": "40992c2a-513e-4837-9594-23411fd42afd"
     },
     {
       "idle_timeout": "30m",
@@ -305,11 +289,11 @@
       "interval": "10m",
       "outbounds": [
         "outage-17fa1cf621051cd5",
+        "outage-7395d76abc45c63f",
         "outage-eefab8744af447e3",
         "outage-bc1b8c37b73e3a21",
-        "outage-1d564b564c27bef7",
+        "outage-c13545b25abe02d2",
         "outage-da032ca41aa22344",
-        "outage-99af2a53e507a43d",
         "outage-e61ff53171ece157",
         "outage-300eb6dbb7c4c2cf",
         "outage-dcffd099d40e252f",
@@ -317,9 +301,9 @@
         "outage-d7d82aaf4025d413",
         "outage-94db97c41ac46344",
         "outage-7d590772c1b134a0",
-        "outage-93df46a111743980",
         "outage-3ca036ecf799c48b",
-        "outage-0617ee951b8abf61"
+        "outage-ae3f687b15fe3b62",
+        "outage-9cac9ad6c7a1f3d5"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
