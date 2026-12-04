@@ -48,6 +48,31 @@
       "tag": "resilient-61a4ffd9347d23ad"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.18.37.228",
+            "port": 8080,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "none",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "tag": "resilient-386afeeae0ab3726"
+    },
+    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -429,6 +454,28 @@
       "settings": {
         "vnext": [
           {
+            "address": "35.176.79.141",
+            "port": 22223,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-8c772fae16663ed7"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "146.103.42.165",
             "port": 9543,
             "users": [
@@ -508,6 +555,64 @@
         "security": "reality"
       },
       "tag": "resilient-66d3332900a2041a"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "varing.ir.paxaro.ir",
+            "port": 2083,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "9d464bfa-c8b2-4a4f-9bf7-9ec31b339b67"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "asrirran.paxaro.ir"
+        },
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "tag": "resilient-6dc60c7ffccbb4c7"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "a58n97qm.newdomain.pro",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "b432a23a-acff-425c-bf69-70480cd6ed09"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8",
+          "serverName": "noda2.worldfly.io",
+          "shortId": "24bdc58c105351b9"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-069e30fdf0c7c19e"
     },
     {
       "protocol": "vless",

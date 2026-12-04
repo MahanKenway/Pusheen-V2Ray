@@ -33,6 +33,21 @@
     },
     {
       "network": "tcp",
+      "server": "104.18.37.228",
+      "server_port": 8080,
+      "tag": "outage-386afeeae0ab3726",
+      "transport": {
+        "headers": {
+          "Host": "free.nadun.store"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    },
+    {
+      "network": "tcp",
       "password": "e7TTceggMwUMg+aFN:F4",
       "server": "188.114.97.0",
       "server_port": 443,
@@ -152,6 +167,7 @@
       "interval": "10m",
       "outbounds": [
         "outage-61a4ffd9347d23ad",
+        "outage-386afeeae0ab3726",
         "outage-9e496dbe3326c660",
         "outage-7c73fb5230076dac",
         "outage-0034e0fb2f6f77d1",
