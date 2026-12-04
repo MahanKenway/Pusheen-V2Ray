@@ -100,6 +100,30 @@
       "settings": {
         "servers": [
           {
+            "address": "8.6.112.206",
+            "password": "humanity",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "www.trusteeforward.com"
+        },
+        "wsSettings": {
+          "path": "/assignment"
+        }
+      },
+      "tag": "resilient-7c73fb5230076dac"
+    },
+    {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
             "address": "ipfast.kingmna.com",
             "password": "auRVImItMy7CqRAY7FC8Wg",
             "port": 443
@@ -118,30 +142,6 @@
         }
       },
       "tag": "resilient-0034e0fb2f6f77d1"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "199.232.78.160",
-            "password": "mitivpn",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "community.fastly.steamstatic.com"
-        },
-        "wsSettings": {
-          "path": "/?Telegram---DailyConfigs---DailyConfigs---DailyConfigs---DailyConfigs"
-        }
-      },
-      "tag": "resilient-49558645810a2d52"
     },
     {
       "protocol": "vless",
@@ -205,6 +205,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "62.210.91.10",
+            "port": 23576,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "serverName": "fuck.rkn",
+          "shortId": "01"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-6bfab1fd4f5c8c01"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "216.106.187.170",
             "port": 443,
             "users": [
@@ -225,6 +254,57 @@
         }
       },
       "tag": "resilient-3b2812234170dd1b"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "159.195.207.238",
+            "port": 49313,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "855c7aaa-e7d6-463e-971e-d36032744428"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-ccb1fc3f1a752740"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.145.56.134",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "881ae950-6a86-491e-aa90-7087d243637c"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": ""
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "de5.omgcloud.ru"
+        }
+      },
+      "tag": "resilient-c76fa30cc450d881"
     },
     {
       "protocol": "trojan",
@@ -271,35 +351,6 @@
         "security": "none"
       },
       "tag": "resilient-f04f061c0e38ec61"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "51.158.206.97",
-            "port": 23576,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "serverName": "fuck.rkn",
-          "shortId": "01"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-310018d9152890a1"
     },
     {
       "protocol": "vless",
@@ -422,63 +473,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "hw7.jirjirakirani.com",
-            "port": 993,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "52406fc7-b008-4985-8de1-4bc43b2b873a"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "hw7.jirjirakirani.com."
-        },
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "tag": "resilient-96bfa1f7689a5360"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "vps3.nemnogogo.com",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "38308ff1-5aa9-494f-a25a-0f2870d56b3e"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "grpcSettings": {
-          "serviceName": "mobile.api.Event"
-        },
-        "network": "grpc",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false
-        }
-      },
-      "tag": "resilient-72bef4a342780553"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "tr.subscriptionservice.ir",
             "port": 8443,
             "users": [
@@ -495,6 +489,35 @@
         "security": "none"
       },
       "tag": "resilient-77dd99bdc942e0b6"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "xray-bzvhnc.cranl.net",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "xray-bzvhnc.cranl.net"
+        },
+        "wsSettings": {
+          "path": "/vless"
+        }
+      },
+      "tag": "resilient-b665200add7ce1ec"
     },
     {
       "protocol": "blackhole",

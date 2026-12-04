@@ -71,6 +71,25 @@
     },
     {
       "network": "tcp",
+      "password": "humanity",
+      "server": "8.6.112.206",
+      "server_port": 443,
+      "tag": "outage-7c73fb5230076dac",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.trusteeforward.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.trusteeforward.com"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "password": "auRVImItMy7CqRAY7FC8Wg",
       "server": "ipfast.kingmna.com",
       "server_port": 443,
@@ -90,25 +109,6 @@
     },
     {
       "network": "tcp",
-      "password": "mitivpn",
-      "server": "199.232.78.160",
-      "server_port": 443,
-      "tag": "outage-49558645810a2d52",
-      "tls": {
-        "enabled": true,
-        "server_name": "community.fastly.steamstatic.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "community.fastly.steamstatic.com"
-        },
-        "path": "/?Telegram---DailyConfigs---DailyConfigs---DailyConfigs---DailyConfigs",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "server": "216.106.187.170",
       "server_port": 443,
       "tag": "outage-3b2812234170dd1b",
@@ -118,6 +118,14 @@
       },
       "type": "vless",
       "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581"
+    },
+    {
+      "network": "tcp",
+      "server": "159.195.207.238",
+      "server_port": 49313,
+      "tag": "outage-ccb1fc3f1a752740",
+      "type": "vless",
+      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
     },
     {
       "network": "tcp",
@@ -160,25 +168,6 @@
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     },
     {
-      "network": "tcp",
-      "server": "hw7.jirjirakirani.com",
-      "server_port": 993,
-      "tag": "outage-96bfa1f7689a5360",
-      "tls": {
-        "enabled": true,
-        "server_name": "hw7.jirjirakirani.com."
-      },
-      "transport": {
-        "headers": {
-          "Host": "hw7.jirjirakirani.com."
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "52406fc7-b008-4985-8de1-4bc43b2b873a"
-    },
-    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
@@ -186,13 +175,13 @@
         "outage-61a4ffd9347d23ad",
         "outage-75e443521fbdefd3",
         "outage-14407d5db01c21a0",
+        "outage-7c73fb5230076dac",
         "outage-0034e0fb2f6f77d1",
-        "outage-49558645810a2d52",
         "outage-3b2812234170dd1b",
+        "outage-ccb1fc3f1a752740",
         "outage-666a528386463a3b",
         "outage-f04f061c0e38ec61",
-        "outage-60e4e5f6d696d02a",
-        "outage-96bfa1f7689a5360"
+        "outage-60e4e5f6d696d02a"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
