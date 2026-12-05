@@ -14,25 +14,6 @@
   "outbounds": [
     {
       "network": "tcp",
-      "password": "mitivpn",
-      "server": "167.82.64.46",
-      "server_port": 443,
-      "tag": "outage-61a4ffd9347d23ad",
-      "tls": {
-        "enabled": true,
-        "server_name": "firefox.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "firefox.com"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "server": "104.18.37.228",
       "server_port": 8080,
       "tag": "outage-386afeeae0ab3726",
@@ -45,6 +26,25 @@
       },
       "type": "vless",
       "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5"
+    },
+    {
+      "network": "tcp",
+      "password": "mitivpn",
+      "server": "167.82.64.46",
+      "server_port": 443,
+      "tag": "outage-bbfe8cdd10274c51",
+      "tls": {
+        "enabled": true,
+        "server_name": "firefox.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "firefox.com"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "trojan"
     },
     {
       "network": "tcp",
@@ -61,6 +61,63 @@
           "Host": "Apkd964o1oghltGhhT0L0oF.PAGEs.DeV"
         },
         "path": "/tr/K6yFgCX8e93ySqOO4K?ed=2560",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "104.19.138.197",
+      "server_port": 8443,
+      "tag": "outage-7ece756772ef4b68",
+      "tls": {
+        "enabled": true,
+        "server_name": "panel.vezzeee.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "panel.vezzeee.com"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "701dfa97-cf44-4ea1-8318-4358075a41e0"
+    },
+    {
+      "network": "tcp",
+      "password": "humanity",
+      "server": "8.47.69.0",
+      "server_port": 443,
+      "tag": "outage-c05ff94615c23cac",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.pleadcourt.org"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.pleadcourt.org"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "humanity",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "tag": "outage-202186bcdcaf6336",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ignitelimit.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.ignitelimit.com"
+        },
+        "path": "//assignment",
         "type": "ws"
       },
       "type": "trojan"
@@ -86,10 +143,10 @@
     },
     {
       "network": "tcp",
-      "password": "auRVImItMy7CqRAY7FC8Wg",
+      "password": "Z-jckziI1rW4yrUMorrv0Q",
       "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "tag": "outage-0034e0fb2f6f77d1",
+      "tag": "outage-7b292c73db474699",
       "tls": {
         "enabled": true,
         "server_name": "cdn.akamai.steamstatic.com"
@@ -204,11 +261,14 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
-        "outage-61a4ffd9347d23ad",
         "outage-386afeeae0ab3726",
+        "outage-bbfe8cdd10274c51",
         "outage-9e496dbe3326c660",
+        "outage-7ece756772ef4b68",
+        "outage-c05ff94615c23cac",
+        "outage-202186bcdcaf6336",
         "outage-7c73fb5230076dac",
-        "outage-0034e0fb2f6f77d1",
+        "outage-7b292c73db474699",
         "outage-be1fed573cdd3ed4",
         "outage-427f147edfd3394a",
         "outage-7651a82cc2f0413f",
