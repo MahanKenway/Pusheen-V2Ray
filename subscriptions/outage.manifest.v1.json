@@ -1,5 +1,5 @@
 {
-  "artifact_hash": "a16b239c577a7b362c9b33ae279215bbbb640e96ead081587ad4186b2ec8aa90",
+  "artifact_hash": "18d191995857a7410fae419a80ff7977d1f1e817b163d29fe757b8ac10d81ee2",
   "by_protocol": {
     "trojan": 10,
     "vless": 11
@@ -20,9 +20,9 @@
     "vless:ws:none": 1,
     "vless:ws:tls": 3
   },
-  "created_at": "2026-12-06T02:43:10.758352+00:00",
+  "created_at": "2026-12-06T10:57:46.519000+00:00",
   "notice": "Recent TCP-reachability evidence from the validator origin with anti-concentration selection; not an end-to-end or Iran-availability guarantee.",
-  "reachable_count": 49,
+  "reachable_count": 52,
   "schema_version": 1,
   "selected_count": 21,
   "selection": {
@@ -32,7 +32,10 @@
     "max_source_share": 0.25,
     "max_transport_family_share": 0.35
   },
-  "snapshot_id": "20261206T024310Z-a16b239c577a",
-  "source_errors": {},
+  "snapshot_id": "20261206T105746Z-18d191995857",
+  "source_errors": {
+    "ebrasha-trojan-probationary": "SOURCE_HTTP_404",
+    "farid-iran-vless-probationary": "SOURCE_TOO_LARGE"
+  },
   "tier": "tcp-reachable-outage-diverse-v1"
 }
