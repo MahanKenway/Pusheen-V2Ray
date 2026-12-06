@@ -604,6 +604,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "194.147.88.91",
+            "port": 20116,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "serverName": "betmenvpn.store",
+          "shortId": "c8ac2d3510a3907b"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-c7108ff802e3bbcf"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "45.131.65.242",
             "port": 443,
             "users": [
@@ -647,6 +676,28 @@
         "security": "none"
       },
       "tag": "resilient-8c772fae16663ed7"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "15.236.125.39",
+            "port": 22223,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-1b49bafd911de6a4"
     },
     {
       "protocol": "vless",
@@ -825,6 +876,36 @@
       "settings": {
         "vnext": [
           {
+            "address": "155.212.190.83",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "IMBAVPN_ebe820b6_1_1"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0",
+          "serverName": "amd.com",
+          "shortId": "02",
+          "spiderX": "/TRwCijNnVTcT8OH"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-286aaa9e1a910a07"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "205.186.112.19",
             "port": 443,
             "users": [
@@ -988,6 +1069,36 @@
       "tag": "resilient-b665200add7ce1ec"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "202.181.148.76",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "d715256a-732e-4a96-bbcc-cf808040a11e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "JGKUjcu8BHj4ciJsms_Lro3ZZTAM4gUfq7YreLdPNSU",
+          "serverName": "www.yandex.ru",
+          "shortId": "344dfc08248a9815",
+          "spiderX": "/"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-9223172bc43db947"
+    },
+    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -1010,38 +1121,6 @@
         "security": "reality"
       },
       "tag": "resilient-218fd9d54999f73c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "dl1.viramiss.ir",
-            "port": 8443,
-            "users": [
-              {
-                "encryption": "mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00",
-                "flow": "xtls-rprx-vision",
-                "id": "b49ec7e3-9744-40b1-977f-0df4f922b041"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "grpcSettings": {
-          "serviceName": ""
-        },
-        "network": "grpc",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "D2JZi02RbRJEJOOyWKgKYAYeDJpdu4XbCAqAWjUBQRM",
-          "serverName": "tgju.org",
-          "shortId": "9fe4d67009148313"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-b2d3f51d38b6a4b5"
     },
     {
       "protocol": "blackhole",
