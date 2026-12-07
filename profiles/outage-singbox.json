@@ -218,6 +218,27 @@
       "uuid": "c35050ce-01ab-45a9-91b8-54cec637d0a8"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "196.240.125.226",
+      "server_port": 8443,
+      "tag": "outage-bc042cb990ed2aa7",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b0f0c5e.vmagnum.win"
+      },
+      "type": "vless",
+      "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    },
+    {
+      "network": "tcp",
+      "server": "15.236.99.13",
+      "server_port": 22222,
+      "tag": "outage-31a8972b6879dad9",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
       "network": "tcp",
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "server": "t07.emfast.top",
@@ -228,33 +249,6 @@
         "server_name": "t07.emfast.top"
       },
       "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "server": "159.195.207.238",
-      "server_port": 49313,
-      "tag": "outage-ccb1fc3f1a752740",
-      "type": "vless",
-      "uuid": "855c7aaa-e7d6-463e-971e-d36032744428"
-    },
-    {
-      "network": "tcp",
-      "server": "www.visa.com.hk",
-      "server_port": 443,
-      "tag": "outage-badf91192a4bad8b",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp-osa.862400.xyz"
-      },
-      "transport": {
-        "headers": {
-          "Host": "jp-osa.862400.xyz"
-        },
-        "path": "/announcement",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "fbef0181-7398-41da-9862-98344df04ad4"
     },
     {
       "network": "tcp",
@@ -284,9 +278,9 @@
         "outage-be1fed573cdd3ed4",
         "outage-427f147edfd3394a",
         "outage-7651a82cc2f0413f",
+        "outage-bc042cb990ed2aa7",
+        "outage-31a8972b6879dad9",
         "outage-8c1d1d578814dadc",
-        "outage-ccb1fc3f1a752740",
-        "outage-badf91192a4bad8b",
         "outage-ec8a51b05ff1c911"
       ],
       "tag": "outage-auto",
