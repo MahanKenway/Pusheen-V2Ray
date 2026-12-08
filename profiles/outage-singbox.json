@@ -33,63 +33,6 @@
     },
     {
       "network": "tcp",
-      "server": "104.19.138.197",
-      "server_port": 8443,
-      "tag": "outage-7ece756772ef4b68",
-      "tls": {
-        "enabled": true,
-        "server_name": "panel.vezzeee.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "panel.vezzeee.com"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "701dfa97-cf44-4ea1-8318-4358075a41e0"
-    },
-    {
-      "network": "tcp",
-      "password": "humanity",
-      "server": "8.47.69.0",
-      "server_port": 443,
-      "tag": "outage-c05ff94615c23cac",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.pleadcourt.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.pleadcourt.org"
-        },
-        "path": "/assignment",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "password": "humanity",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "tag": "outage-202186bcdcaf6336",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ignitelimit.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.ignitelimit.com"
-        },
-        "path": "//assignment",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "password": "humanity",
       "server": "45.128.76.242",
       "server_port": 443,
@@ -124,6 +67,25 @@
     },
     {
       "network": "tcp",
+      "password": "humanity",
+      "server": "188.114.97.6",
+      "server_port": 443,
+      "tag": "outage-d121f2060b559f2d",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.volumeroot.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.volumeroot.com"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "data.plumstatic.com",
       "server_port": 443,
       "tag": "outage-c1600f159421faa1",
@@ -142,6 +104,14 @@
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
     },
     {
+      "network": "tcp",
+      "server": "51.200.67.55",
+      "server_port": 22222,
+      "tag": "outage-69a73744deaae1ab",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "server": "196.240.125.226",
@@ -153,6 +123,14 @@
       },
       "type": "vless",
       "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    },
+    {
+      "network": "tcp",
+      "server": "13.38.240.194",
+      "server_port": 22222,
+      "tag": "outage-3359450911986471",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "network": "tcp",
@@ -200,13 +178,13 @@
       "interval": "10m",
       "outbounds": [
         "outage-d6613c571a996897",
-        "outage-7ece756772ef4b68",
-        "outage-c05ff94615c23cac",
-        "outage-202186bcdcaf6336",
         "outage-d85a2279a460f88c",
         "outage-151218a5515269b5",
+        "outage-d121f2060b559f2d",
         "outage-c1600f159421faa1",
+        "outage-69a73744deaae1ab",
         "outage-bc042cb990ed2aa7",
+        "outage-3359450911986471",
         "outage-efbe841b9a10512a",
         "outage-31a8972b6879dad9",
         "outage-8c1d1d578814dadc",
