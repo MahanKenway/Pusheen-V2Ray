@@ -14,6 +14,25 @@
   "outbounds": [
     {
       "network": "tcp",
+      "password": "mitivpn",
+      "server": "199.232.78.188",
+      "server_port": 443,
+      "tag": "outage-d6613c571a996897",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssl.fastly.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "ssl.fastly.com"
+        },
+        "path": "@rzea8pppooopppppppp",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "104.19.138.197",
       "server_port": 8443,
       "tag": "outage-7ece756772ef4b68",
@@ -105,44 +124,6 @@
     },
     {
       "network": "tcp",
-      "password": "gHQP0D7D15",
-      "server": "104.25.239.113",
-      "server_port": 2053,
-      "tag": "outage-be1fed573cdd3ed4",
-      "tls": {
-        "enabled": true,
-        "server_name": "marvdasht.phonecomparisonblog.org"
-      },
-      "transport": {
-        "headers": {
-          "Host": "marvdasht.phonecomparisonblog.org"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "server": "elliot.ns.cloudflare.com",
-      "server_port": 443,
-      "tag": "outage-7651a82cc2f0413f",
-      "tls": {
-        "enabled": true,
-        "server_name": "octopusss5.info"
-      },
-      "transport": {
-        "headers": {
-          "Host": "octopusss5.info"
-        },
-        "path": "/udfyfws@ThePackageCom",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "c35050ce-01ab-45a9-91b8-54cec637d0a8"
-    },
-    {
-      "network": "tcp",
       "server": "data.plumstatic.com",
       "server_port": 443,
       "tag": "outage-c1600f159421faa1",
@@ -172,6 +153,14 @@
       },
       "type": "vless",
       "uuid": "f961f022-999a-4ab0-b875-d19c03ad2c1c"
+    },
+    {
+      "network": "tcp",
+      "server": "15.188.219.88",
+      "server_port": 22224,
+      "tag": "outage-efbe841b9a10512a",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "network": "tcp",
@@ -210,15 +199,15 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-d6613c571a996897",
         "outage-7ece756772ef4b68",
         "outage-c05ff94615c23cac",
         "outage-202186bcdcaf6336",
         "outage-d85a2279a460f88c",
         "outage-151218a5515269b5",
-        "outage-be1fed573cdd3ed4",
-        "outage-7651a82cc2f0413f",
         "outage-c1600f159421faa1",
         "outage-bc042cb990ed2aa7",
+        "outage-efbe841b9a10512a",
         "outage-31a8972b6879dad9",
         "outage-8c1d1d578814dadc",
         "outage-ec8a51b05ff1c911"
