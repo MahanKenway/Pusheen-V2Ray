@@ -53,6 +53,25 @@
     {
       "network": "tcp",
       "password": "humanity",
+      "server": "188.42.145.180",
+      "server_port": 443,
+      "tag": "outage-57ee7499dfab267b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.volumeroot.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.volumeroot.com"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "humanity",
       "server": "45.128.76.242",
       "server_port": 443,
       "tag": "outage-d85a2279a460f88c",
@@ -167,6 +186,7 @@
       "outbounds": [
         "outage-c8c5a62994fbac95",
         "outage-d6613c571a996897",
+        "outage-57ee7499dfab267b",
         "outage-d85a2279a460f88c",
         "outage-151218a5515269b5",
         "outage-c1600f159421faa1",
