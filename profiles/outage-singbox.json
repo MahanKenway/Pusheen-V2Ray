@@ -33,25 +33,6 @@
     },
     {
       "network": "tcp",
-      "password": "mitivpn",
-      "server": "199.232.78.188",
-      "server_port": 443,
-      "tag": "outage-d6613c571a996897",
-      "tls": {
-        "enabled": true,
-        "server_name": "ssl.fastly.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "ssl.fastly.com"
-        },
-        "path": "@rzea8pppooopppppppp",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "password": "humanity",
       "server": "188.42.145.180",
       "server_port": 443,
@@ -66,6 +47,37 @@
         },
         "path": "/assignment",
         "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "humanity",
+      "server": "188.114.97.7",
+      "server_port": 443,
+      "tag": "outage-e4b7ae205980e755",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ignitelimit.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.ignitelimit.com"
+        },
+        "path": "/assignment?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "tag": "outage-368e2db6800f058d",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
       },
       "type": "trojan"
     },
@@ -86,14 +98,6 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
-      "network": "tcp",
-      "server": "15.188.219.88",
-      "server_port": 22224,
-      "tag": "outage-efbe841b9a10512a",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "server": "196.240.125.26",
@@ -108,15 +112,22 @@
     },
     {
       "network": "tcp",
-      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-      "server": "sclass-c2.catcat321.com",
-      "server_port": 20003,
-      "tag": "outage-daeeb5bec23feb50",
+      "server": "31.77.131.6",
+      "server_port": 443,
+      "tag": "outage-78df1587a1f1c941",
       "tls": {
         "enabled": true,
-        "server_name": "hk.catxstar.com"
+        "server_name": "nl6.mmgse.dynv6.net"
       },
-      "type": "trojan"
+      "transport": {
+        "headers": {
+          "Host": "nl6.mmgse.dynv6.net"
+        },
+        "path": "/e7b3f2a1",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
     },
     {
       "idle_timeout": "30m",
@@ -124,13 +135,13 @@
       "interval": "10m",
       "outbounds": [
         "outage-c8c5a62994fbac95",
-        "outage-d6613c571a996897",
         "outage-57ee7499dfab267b",
+        "outage-e4b7ae205980e755",
+        "outage-368e2db6800f058d",
         "outage-69a73744deaae1ab",
         "outage-3359450911986471",
-        "outage-efbe841b9a10512a",
         "outage-3426568c32f7c3b6",
-        "outage-daeeb5bec23feb50"
+        "outage-78df1587a1f1c941"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
