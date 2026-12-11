@@ -71,59 +71,6 @@
     },
     {
       "network": "tcp",
-      "password": "humanity",
-      "server": "45.128.76.242",
-      "server_port": 443,
-      "tag": "outage-d85a2279a460f88c",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.trusteeforward.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "www.trusteeforward.com"
-        },
-        "path": "/assignment",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "server": "172.67.156.116",
-      "server_port": 2052,
-      "tag": "outage-151218a5515269b5",
-      "transport": {
-        "headers": {
-          "Host": "eu02.123450908.xyz"
-        },
-        "path": "/rain1226",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
-    },
-    {
-      "network": "tcp",
-      "server": "data.plumstatic.com",
-      "server_port": 443,
-      "tag": "outage-c1600f159421faa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "data.plumstatic.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "data.plumstatic.com"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
-    },
-    {
-      "network": "tcp",
       "server": "51.200.67.55",
       "server_port": 22222,
       "tag": "outage-69a73744deaae1ab",
@@ -147,6 +94,19 @@
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "196.240.125.26",
+      "server_port": 8443,
+      "tag": "outage-3426568c32f7c3b6",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v1-6b186784.sirius.com.de"
+      },
+      "type": "vless",
+      "uuid": "842932c4-0abc-49b0-8110-9a0f5340f6dd"
+    },
+    {
       "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "sclass-c2.catcat321.com",
@@ -166,12 +126,10 @@
         "outage-c8c5a62994fbac95",
         "outage-d6613c571a996897",
         "outage-57ee7499dfab267b",
-        "outage-d85a2279a460f88c",
-        "outage-151218a5515269b5",
-        "outage-c1600f159421faa1",
         "outage-69a73744deaae1ab",
         "outage-3359450911986471",
         "outage-efbe841b9a10512a",
+        "outage-3426568c32f7c3b6",
         "outage-daeeb5bec23feb50"
       ],
       "tag": "outage-auto",

@@ -126,55 +126,6 @@
       "tag": "resilient-57ee7499dfab267b"
     },
     {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "45.128.76.242",
-            "password": "humanity",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "www.trusteeforward.com"
-        },
-        "wsSettings": {
-          "path": "/assignment"
-        }
-      },
-      "tag": "resilient-d85a2279a460f88c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.67.156.116",
-            "port": 2052,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "5744e593-1cc8-48fa-b8ca-57cd494fe35b"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "none",
-        "wsSettings": {
-          "path": "/rain1226"
-        }
-      },
-      "tag": "resilient-151218a5515269b5"
-    },
-    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -202,35 +153,6 @@
         "security": "reality"
       },
       "tag": "resilient-e3dfad2884035782"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "data.plumstatic.com",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "data.plumstatic.com"
-        },
-        "wsSettings": {
-          "path": "/ws"
-        }
-      },
-      "tag": "resilient-c1600f159421faa1"
     },
     {
       "protocol": "vless",
@@ -297,88 +219,6 @@
         "security": "none"
       },
       "tag": "resilient-efbe841b9a10512a"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.32.101.93",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "telegram-id-ArV2ray3"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "grpcSettings": {
-          "serviceName": "telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegram-ArV2ray,telegra\u06f0m\u06f9-ArV2ray,telegram-ArV2ray,telegram-ArV2ray"
-        },
-        "network": "grpc",
-        "security": "none"
-      },
-      "tag": "resilient-f0908e11c61ec02e"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.164.82.74",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-          "serverName": "mother-earth.fyi"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-20d9851a5d7e0c18"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "31.56.18.99",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "0ef68b29-266e-4e0a-b935-eaa02975a439"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8",
-          "serverName": "play.cloudconsole.ru",
-          "shortId": "d16188300cd57a53"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-536f0c7c302a4f5f"
     },
     {
       "protocol": "vless",
@@ -470,6 +310,63 @@
       "settings": {
         "vnext": [
           {
+            "address": "mail.stargazing.wiki",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "106a7dd1-8701-4016-82fb-eb75226390ff"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo",
+          "serverName": "mail.stargazing.wiki"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-8b7fca482e674d0e"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "bn.krypton.info.tr",
+            "port": 1500,
+            "users": [
+              {
+                "encryption": "mlkem768x25519plus.native.0rtt.dJfiBjt1uhgUJkOXFTdvasYLBkSUS3AivBdEFPNbjBw",
+                "flow": "xtls-rprx-vision",
+                "id": "5d6d933d-948e-40dc-896b-a56f63a6ec9d"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0",
+          "serverName": "arxiv.org",
+          "shortId": "392c2513a04dfb37"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-0ee2c0ccbdd074a2"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "31.77.131.6",
             "port": 443,
             "users": [
@@ -493,35 +390,6 @@
         }
       },
       "tag": "resilient-78df1587a1f1c941"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "82.24.142.137",
-            "port": 2053,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "alfa.82-24-142-137.sslip.io"
-        },
-        "wsSettings": {
-          "path": "/alfa-ws"
-        }
-      },
-      "tag": "resilient-4f6233b966e2faaf"
     },
     {
       "protocol": "vless",
@@ -558,35 +426,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "144.31.4.91",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "serverName": "pl2.nfnpx.online",
-          "shortId": "c47eebaddf019503"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-39b26c6ad85653b7"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "82.139.242.104",
             "port": 35738,
             "users": [
@@ -609,6 +448,28 @@
         "security": "reality"
       },
       "tag": "resilient-318850fbc8cc08de"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "77.92.151.89",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "mlkem768x25519plus.native.0rtt.KfUbpa9f2Qz_ClfFafzcgT_QxjPNasrPaEcZ6J4ISC0",
+                "id": "adc23ea9-8fb1-49eb-9756-3954e2152ecb"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-46c12440f44e9345"
     },
     {
       "protocol": "trojan",
@@ -658,28 +519,6 @@
         "security": "reality"
       },
       "tag": "resilient-4cc2f6d14fb7f58c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "51.21.127.61",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "mlkem768x25519plus.native.0rtt.hQz2h5eNZ_8ZqKnlqVxyHNDnBNkoR2BUHHfxtoQDSFQ",
-                "id": "59dcf86b-3174-4ea4-83a3-307b618554d2"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-6ee50279e539de7f"
     },
     {
       "protocol": "vless",
@@ -824,7 +663,7 @@
             "users": [
               {
                 "encryption": "none",
-                "id": "7f1c98d9-19a7-451f-ae9e-645ffe631361"
+                "id": "d7c86d50-e74c-4a29-8499-3f4d49fdfaa0"
               }
             ]
           }
@@ -840,7 +679,7 @@
           "allowInsecure": false
         }
       },
-      "tag": "resilient-fc2ad664ed4eab7f"
+      "tag": "resilient-85d5ff2e2bdbc76b"
     },
     {
       "protocol": "vless",
@@ -899,35 +738,6 @@
         "security": "reality"
       },
       "tag": "resilient-ec6e80a6f64d7005"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "irus.mobileemdad.top",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "d4620566-8c68-477c-a97a-887fdf2502e1"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "dMBDL7ry94pavIxYmzimeyaCqor6fUNb0v3dzHif9xY",
-          "serverName": "play.google.com",
-          "shortId": "e64e9f5eefbffc15"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-59bf2eca97eb2d2e"
     },
     {
       "protocol": "blackhole",
