@@ -14,25 +14,6 @@
   "outbounds": [
     {
       "network": "tcp",
-      "server": "104.20.0.89",
-      "server_port": 2053,
-      "tag": "outage-c8c5a62994fbac95",
-      "tls": {
-        "enabled": true,
-        "server_name": "farsnewsir.pages.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "farsnewsir.pages.dev"
-        },
-        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de"
-    },
-    {
-      "network": "tcp",
       "password": "humanity",
       "server": "188.42.145.180",
       "server_port": 443,
@@ -82,22 +63,6 @@
       "type": "trojan"
     },
     {
-      "network": "tcp",
-      "server": "51.200.67.55",
-      "server_port": 22222,
-      "tag": "outage-69a73744deaae1ab",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "network": "tcp",
-      "server": "13.38.240.194",
-      "server_port": 22222,
-      "tag": "outage-3359450911986471",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "server": "196.240.125.26",
@@ -130,18 +95,38 @@
       "uuid": "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
     },
     {
+      "network": "tcp",
+      "server": "77.92.151.89",
+      "server_port": 443,
+      "tag": "outage-46c12440f44e9345",
+      "type": "vless",
+      "uuid": "adc23ea9-8fb1-49eb-9756-3954e2152ecb"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "2.31.216.133",
+      "server_port": 8080,
+      "tag": "outage-0341f8f5728aa5a2",
+      "tls": {
+        "enabled": true,
+        "server_name": "direct.tkteam-shop.com"
+      },
+      "type": "vless",
+      "uuid": "d10ea503-b527-4b00-8636-bdf5d44845af"
+    },
+    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
-        "outage-c8c5a62994fbac95",
         "outage-57ee7499dfab267b",
         "outage-e4b7ae205980e755",
         "outage-368e2db6800f058d",
-        "outage-69a73744deaae1ab",
-        "outage-3359450911986471",
         "outage-3426568c32f7c3b6",
-        "outage-78df1587a1f1c941"
+        "outage-78df1587a1f1c941",
+        "outage-46c12440f44e9345",
+        "outage-0341f8f5728aa5a2"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
