@@ -28,30 +28,6 @@
       "settings": {
         "servers": [
           {
-            "address": "188.42.145.180",
-            "password": "humanity",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "www.volumeroot.com"
-        },
-        "wsSettings": {
-          "path": "/assignment"
-        }
-      },
-      "tag": "resilient-57ee7499dfab267b"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
             "address": "188.114.97.7",
             "password": "humanity",
             "port": 443
@@ -210,93 +186,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "31.77.131.6",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "31bb50c4-06cf-43f0-a599-71cc3e76dc10"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "nl6.mmgse.dynv6.net"
-        },
-        "wsSettings": {
-          "path": "/e7b3f2a1"
-        }
-      },
-      "tag": "resilient-78df1587a1f1c941"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "144.31.166.216",
-            "port": 8443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "a297506d-7144-40dd-95a8-8f36294ca7ba"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "grpcSettings": {
-          "serviceName": "api"
-        },
-        "network": "grpc",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "P_cdQAUz9wosfHFZp0XcKe5b9cWb0YdBVOA3F9MpPhg",
-          "serverName": "chatgpt.com"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-ec2792a572001fa2"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "82.139.242.104",
-            "port": 35738,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "399c9cc0-6b40-4e09-a1c6-be1aaecedbfe"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo",
-          "serverName": "www.ebay.com"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-318850fbc8cc08de"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "77.92.151.89",
             "port": 443,
             "users": [
@@ -369,6 +258,64 @@
         }
       },
       "tag": "resilient-0341f8f5728aa5a2"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "179.254.166.6",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "adbd32cd-5086-413b-bb93-66b01ac33f7c"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "voucherportal.cleanfoodshop.org"
+        }
+      },
+      "tag": "resilient-d37eb52fe23cc6a6"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "84.75.64.201",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "0c68b325-5c39-4b0d-b528-cdab82fc767e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
+          "serverName": "6afe6ft.ee1.hopnode.icu",
+          "shortId": "83ccdf1a74af46f1"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-28e477f4e02dff00"
     },
     {
       "protocol": "vless",
@@ -461,36 +408,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "help.web130job.com",
-            "port": 44433,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "410bfc12-8d44-42ae-8205-e63c91aa73e3"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "R43ZUDfXBA2Eb1Xd61rJzO9IhMEKKnMIyFP8LmeefX4",
-          "serverName": "aparat.com",
-          "shortId": "ffdb3abc",
-          "spiderX": "/"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-039ea972ae60323d"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "cdn.yemnaro.ir",
             "port": 443,
             "users": [
@@ -543,34 +460,6 @@
         }
       },
       "tag": "resilient-e7e3cfbb20709c03"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "4263735de24626gem.garluma.ir",
-            "port": 3393,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "845f5627-0cbb-4bd1-b1ce-f50836a18ee9"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE",
-          "serverName": "www.hetzner.com",
-          "shortId": "9791feaccc1ca4d8"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-ec6e80a6f64d7005"
     },
     {
       "protocol": "blackhole",
