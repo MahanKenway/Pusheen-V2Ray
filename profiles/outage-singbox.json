@@ -14,6 +14,44 @@
   "outbounds": [
     {
       "network": "tcp",
+      "server": "172.64.154.113",
+      "server_port": 8443,
+      "tag": "outage-156016c6dc07f2d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "freeceshi6.frii.site"
+      },
+      "transport": {
+        "headers": {
+          "Host": "freeceshi6.frii.site"
+        },
+        "path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227"
+    },
+    {
+      "network": "tcp",
+      "server": "172.66.3.197",
+      "server_port": 2087,
+      "tag": "outage-03b7ad31d8afea2a",
+      "tls": {
+        "enabled": true,
+        "server_name": "io2.nnnr.me"
+      },
+      "transport": {
+        "headers": {
+          "Host": "io2.nnnr.me"
+        },
+        "path": "/content/wiki/img/proxyip=proxyip.sg.cmliussss.net?ed=2560fp=chrome",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "1cb47241-7a0b-4c21-85b6-b4833772487c"
+    },
+    {
+      "network": "tcp",
       "password": "humanity",
       "server": "188.114.97.7",
       "server_port": 443,
@@ -44,19 +82,6 @@
       "type": "trojan"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "server": "196.240.125.26",
-      "server_port": 8443,
-      "tag": "outage-3426568c32f7c3b6",
-      "tls": {
-        "enabled": true,
-        "server_name": "api-v1-6b186784.sirius.com.de"
-      },
-      "type": "vless",
-      "uuid": "842932c4-0abc-49b0-8110-9a0f5340f6dd"
-    },
-    {
       "network": "tcp",
       "server": "77.92.151.89",
       "server_port": 443,
@@ -82,9 +107,10 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-156016c6dc07f2d2",
+        "outage-03b7ad31d8afea2a",
         "outage-e4b7ae205980e755",
         "outage-368e2db6800f058d",
-        "outage-3426568c32f7c3b6",
         "outage-46c12440f44e9345",
         "outage-0341f8f5728aa5a2"
       ],
