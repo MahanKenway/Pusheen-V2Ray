@@ -14,6 +14,25 @@
   "outbounds": [
     {
       "network": "tcp",
+      "server": "104.21.50.10",
+      "server_port": 443,
+      "tag": "outage-8f2e676d18346128",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.torova.site"
+      },
+      "transport": {
+        "headers": {
+          "Host": "cdn.torova.site"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "11824b2a-c1e7-4565-b68f-e2f5e30a55ae"
+    },
+    {
+      "network": "tcp",
       "server": "172.64.154.113",
       "server_port": 8443,
       "tag": "outage-156016c6dc07f2d2",
@@ -82,12 +101,17 @@
       "type": "trojan"
     },
     {
+      "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "server": "77.92.151.89",
-      "server_port": 443,
-      "tag": "outage-46c12440f44e9345",
+      "server": "196.198.111.206",
+      "server_port": 8443,
+      "tag": "outage-3ee836e297a7295c",
+      "tls": {
+        "enabled": true,
+        "server_name": "6b128932-v4.cervantes.org.uk"
+      },
       "type": "vless",
-      "uuid": "adc23ea9-8fb1-49eb-9756-3954e2152ecb"
+      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -107,11 +131,12 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-8f2e676d18346128",
         "outage-156016c6dc07f2d2",
         "outage-03b7ad31d8afea2a",
         "outage-e4b7ae205980e755",
         "outage-368e2db6800f058d",
-        "outage-46c12440f44e9345",
+        "outage-3ee836e297a7295c",
         "outage-0341f8f5728aa5a2"
       ],
       "tag": "outage-auto",

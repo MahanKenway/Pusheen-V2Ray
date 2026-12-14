@@ -28,6 +28,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "104.21.50.10",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "11824b2a-c1e7-4565-b68f-e2f5e30a55ae"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "cdn.torova.site"
+        },
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "tag": "resilient-8f2e676d18346128"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "172.64.154.113",
             "port": 8443,
             "users": [
@@ -131,13 +160,13 @@
       "settings": {
         "vnext": [
           {
-            "address": "mail.stargazing.wiki",
-            "port": 443,
+            "address": "144.31.172.220",
+            "port": 11443,
             "users": [
               {
                 "encryption": "none",
                 "flow": "xtls-rprx-vision",
-                "id": "106a7dd1-8701-4016-82fb-eb75226390ff"
+                "id": "dd552aba-f85d-4605-b628-fcc226afe179"
               }
             ]
           }
@@ -147,25 +176,26 @@
         "network": "tcp",
         "realitySettings": {
           "fingerprint": "firefox",
-          "publicKey": "22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo",
-          "serverName": "mail.stargazing.wiki"
+          "publicKey": "ifZk88fwSuaM-5NYcS2wXeJ3Ieojkj-T0zcuFT7PBkU",
+          "serverName": "141.0.187.27",
+          "shortId": "cafbe8d6d681140d"
         },
         "security": "reality"
       },
-      "tag": "resilient-8b7fca482e674d0e"
+      "tag": "resilient-fc7361fcc4ea2a91"
     },
     {
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "bn.krypton.info.tr",
-            "port": 1500,
+            "address": "213.199.57.127",
+            "port": 2087,
             "users": [
               {
-                "encryption": "mlkem768x25519plus.native.0rtt.dJfiBjt1uhgUJkOXFTdvasYLBkSUS3AivBdEFPNbjBw",
+                "encryption": "none",
                 "flow": "xtls-rprx-vision",
-                "id": "5d6d933d-948e-40dc-896b-a56f63a6ec9d"
+                "id": "0f82d566-1273-43c5-a73c-229997b3b4b0"
               }
             ]
           }
@@ -175,25 +205,26 @@
         "network": "tcp",
         "realitySettings": {
           "fingerprint": "chrome",
-          "publicKey": "AmZpQrL6anpwch9Gr84yoLo4-87Ubpt9lH0lfUBZgD0",
-          "serverName": "arxiv.org",
-          "shortId": "392c2513a04dfb37"
+          "publicKey": "Y8U3PhV0K8jT4PBHq-rhCA4eUtOXa1CNB9waCvZbZSc",
+          "serverName": "blog.api.www.cloudflare.com",
+          "shortId": "42"
         },
         "security": "reality"
       },
-      "tag": "resilient-0ee2c0ccbdd074a2"
+      "tag": "resilient-f66cb06b33b740a2"
     },
     {
       "protocol": "vless",
       "settings": {
         "vnext": [
           {
-            "address": "77.92.151.89",
-            "port": 443,
+            "address": "196.198.111.206",
+            "port": 8443,
             "users": [
               {
-                "encryption": "mlkem768x25519plus.native.0rtt.KfUbpa9f2Qz_ClfFafzcgT_QxjPNasrPaEcZ6J4ISC0",
-                "id": "adc23ea9-8fb1-49eb-9756-3954e2152ecb"
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
               }
             ]
           }
@@ -201,9 +232,13 @@
       },
       "streamSettings": {
         "network": "tcp",
-        "security": "none"
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "6b128932-v4.cervantes.org.uk"
+        }
       },
-      "tag": "resilient-46c12440f44e9345"
+      "tag": "resilient-3ee836e297a7295c"
     },
     {
       "protocol": "vless",
@@ -498,6 +533,34 @@
       "settings": {
         "vnext": [
           {
+            "address": "www.pexqelo.ir",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "7af0a8e6-9643-42a6-8142-0266a78cd0aa"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": "@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,"
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false
+        }
+      },
+      "tag": "resilient-d10ff9db07fc0a85"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "p2real5.greewebservices.ir",
             "port": 1350,
             "users": [
@@ -526,28 +589,54 @@
       "settings": {
         "vnext": [
           {
-            "address": "www.pexqelo.ir",
-            "port": 443,
+            "address": "xn-free.onlinernet.ir",
+            "port": 9053,
             "users": [
               {
                 "encryption": "none",
-                "id": "f5c65c1c-6154-46a0-8b96-90f0acd30505"
+                "id": "16079c57-b94d-4e4a-b974-538acdb8f23a"
               }
             ]
           }
         ]
       },
       "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "sx3DoHxeStGE2ZaYTUMU2FVqk7X1wmTMYqNTgqqHliY",
+          "serverName": "www.hetzner.com",
+          "shortId": "9ef61e7bb420a318"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-eb5fcbc6b478bd1f"
+    },
+    {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "272727-uwbsbshsusu-2880000000.kafsh-topakin.ir",
+            "password": "fYe9dNcbWi",
+            "port": 24538
+          }
+        ]
+      },
+      "streamSettings": {
         "grpcSettings": {
-          "serviceName": "@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,@V2RAYNGRAISI,"
+          "serviceName": "bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn------bored_vpn"
         },
         "network": "grpc",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false
-        }
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "-Cx9fNgQnh6qcukIl2dC7Spxk5dNt1JLDPd3FBhL6jk",
+          "serverName": "www.techradar.com",
+          "shortId": "a62f"
+        },
+        "security": "reality"
       },
-      "tag": "resilient-350c99d3b9e62a81"
+      "tag": "resilient-ae90490eb2b13f6d"
     },
     {
       "protocol": "blackhole",
