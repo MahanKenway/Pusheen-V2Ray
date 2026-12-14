@@ -71,34 +71,69 @@
     },
     {
       "network": "tcp",
-      "password": "humanity",
-      "server": "188.114.97.7",
+      "server": "104.24.24.104",
       "server_port": 443,
-      "tag": "outage-e4b7ae205980e755",
+      "tag": "outage-de18fd1869e47518",
       "tls": {
         "enabled": true,
-        "server_name": "www.ignitelimit.com"
+        "server_name": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
       },
       "transport": {
         "headers": {
-          "Host": "www.ignitelimit.com"
+          "Host": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
         },
-        "path": "/assignment?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+        "path": "/1180286ff800fff7?ed=2560",
         "type": "ws"
       },
-      "type": "trojan"
+      "type": "vless",
+      "uuid": "fcb837fd-eb72-4944-b09a-2342188a41f3"
     },
     {
       "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "sclass-c2.catcat321.com",
       "server_port": 20003,
-      "tag": "outage-368e2db6800f058d",
+      "tag": "outage-4f1301081ab8eb69",
       "tls": {
         "enabled": true,
         "server_name": "hk.catxstar.com"
       },
       "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "18.66.102.11",
+      "server_port": 443,
+      "tag": "outage-26d970e0e5b88489",
+      "tls": {
+        "enabled": true,
+        "server_name": "d1qgbph83a8fw2.cloudfront.net"
+      },
+      "transport": {
+        "headers": {
+          "Host": "d1qgbph83a8fw2.cloudfront.net"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "33bee56c-5708-417d-8f4a-2c132601a033"
+    },
+    {
+      "network": "tcp",
+      "server": "51.44.62.97",
+      "server_port": 22223,
+      "tag": "outage-4b657979050fd037",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "network": "tcp",
+      "server": "51.44.62.97",
+      "server_port": 22222,
+      "tag": "outage-7024ffd6ecf21fef",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -114,17 +149,12 @@
       "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
     },
     {
-      "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "server": "2.31.216.133",
-      "server_port": 8080,
-      "tag": "outage-0341f8f5728aa5a2",
-      "tls": {
-        "enabled": true,
-        "server_name": "direct.tkteam-shop.com"
-      },
-      "type": "vless",
-      "uuid": "d10ea503-b527-4b00-8636-bdf5d44845af"
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "server": "217.217.222.230",
+      "server_port": 20003,
+      "tag": "outage-d16670f9a7ed10a9",
+      "type": "trojan"
     },
     {
       "idle_timeout": "30m",
@@ -134,10 +164,13 @@
         "outage-8f2e676d18346128",
         "outage-156016c6dc07f2d2",
         "outage-03b7ad31d8afea2a",
-        "outage-e4b7ae205980e755",
-        "outage-368e2db6800f058d",
+        "outage-de18fd1869e47518",
+        "outage-4f1301081ab8eb69",
+        "outage-26d970e0e5b88489",
+        "outage-4b657979050fd037",
+        "outage-7024ffd6ecf21fef",
         "outage-3ee836e297a7295c",
-        "outage-0341f8f5728aa5a2"
+        "outage-d16670f9a7ed10a9"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
