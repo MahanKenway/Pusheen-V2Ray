@@ -28,6 +28,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "172.67.160.81",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "fcb837fd-eb72-4944-b09a-2342188a41f3"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
+        },
+        "wsSettings": {
+          "path": "/1180286ff800fff7?ed=2560"
+        }
+      },
+      "tag": "resilient-a1f50aa4d393a193"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "104.21.50.10",
             "port": 443,
             "users": [
@@ -251,6 +280,64 @@
       "settings": {
         "vnext": [
           {
+            "address": "31.77.10.49",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "ec602fad-a5af-4b6f-91d0-977bf97b1d2f"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "Gpu6RSskXPDvAR1aCfo8BZigbsdofWjP2oP_nmq0TnE",
+          "serverName": "www.nvidia.com",
+          "shortId": "b7f1063a40"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-594a53b05d1025bd"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "92.242.165.51",
+            "port": 7823,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "527a3bee-2035-48a4-8c90-fc85995e40a8"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
+          "serverName": "max.ru",
+          "shortId": "4326"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-47b515f639b3465a"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "18.66.102.11",
             "port": 443,
             "users": [
@@ -296,6 +383,28 @@
         "security": "none"
       },
       "tag": "resilient-4b657979050fd037"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "65.109.182.74",
+            "port": 8585,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-8a38826c1e51c9ce"
     },
     {
       "protocol": "vless",
@@ -426,64 +535,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "179.254.166.6",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "adbd32cd-5086-413b-bb93-66b01ac33f7c"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "grpcSettings": {
-          "serviceName": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
-        },
-        "network": "grpc",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "voucherportal.cleanfoodshop.org"
-        }
-      },
-      "tag": "resilient-d37eb52fe23cc6a6"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.75.64.201",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "0c68b325-5c39-4b0d-b528-cdab82fc767e"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU",
-          "serverName": "6afe6ft.ee1.hopnode.icu",
-          "shortId": "83ccdf1a74af46f1"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-28e477f4e02dff00"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "fr-free.fastestrelay.com",
             "port": 443,
             "users": [
@@ -507,6 +558,55 @@
         }
       },
       "tag": "resilient-b786291a9c704481"
+    },
+    {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "pl.zhabulik.ru",
+            "password": "WFer-5gN21nfHbVB2N8s71Z74EPUfzVj",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "pl.zhabulik.ru"
+        }
+      },
+      "tag": "resilient-ed2c75867d9cf665"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sawyers-debrief.sports-streams.org",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "c26ad11c-958d-427c-a027-89fbe073e84c"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+          "serverName": "play.google.com"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-5f8da9fc49bf5165"
     },
     {
       "protocol": "vless",

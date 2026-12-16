@@ -14,6 +14,25 @@
   "outbounds": [
     {
       "network": "tcp",
+      "server": "172.67.160.81",
+      "server_port": 443,
+      "tag": "outage-a1f50aa4d393a193",
+      "tls": {
+        "enabled": true,
+        "server_name": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
+        },
+        "path": "/1180286ff800fff7?ed=2560",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "fcb837fd-eb72-4944-b09a-2342188a41f3"
+    },
+    {
+      "network": "tcp",
       "server": "104.21.50.10",
       "server_port": 443,
       "tag": "outage-8f2e676d18346128",
@@ -129,27 +148,6 @@
     },
     {
       "network": "tcp",
-      "server": "51.44.62.97",
-      "server_port": 22222,
-      "tag": "outage-7024ffd6ecf21fef",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "server": "196.198.111.206",
-      "server_port": 8443,
-      "tag": "outage-3ee836e297a7295c",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk"
-      },
-      "type": "vless",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    },
-    {
-      "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "217.217.222.230",
       "server_port": 20003,
@@ -157,10 +155,23 @@
       "type": "trojan"
     },
     {
+      "network": "tcp",
+      "password": "WFer-5gN21nfHbVB2N8s71Z74EPUfzVj",
+      "server": "pl.zhabulik.ru",
+      "server_port": 443,
+      "tag": "outage-ed2c75867d9cf665",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl.zhabulik.ru"
+      },
+      "type": "trojan"
+    },
+    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-a1f50aa4d393a193",
         "outage-8f2e676d18346128",
         "outage-156016c6dc07f2d2",
         "outage-03b7ad31d8afea2a",
@@ -168,9 +179,8 @@
         "outage-4f1301081ab8eb69",
         "outage-26d970e0e5b88489",
         "outage-4b657979050fd037",
-        "outage-7024ffd6ecf21fef",
-        "outage-3ee836e297a7295c",
-        "outage-d16670f9a7ed10a9"
+        "outage-d16670f9a7ed10a9",
+        "outage-ed2c75867d9cf665"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
