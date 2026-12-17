@@ -33,25 +33,6 @@
     },
     {
       "network": "tcp",
-      "server": "104.21.50.10",
-      "server_port": 443,
-      "tag": "outage-8f2e676d18346128",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.torova.site"
-      },
-      "transport": {
-        "headers": {
-          "Host": "cdn.torova.site"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "11824b2a-c1e7-4565-b68f-e2f5e30a55ae"
-    },
-    {
-      "network": "tcp",
       "server": "104.24.24.104",
       "server_port": 443,
       "tag": "outage-de18fd1869e47518",
@@ -98,6 +79,18 @@
     },
     {
       "network": "tcp",
+      "server": "167.233.183.188",
+      "server_port": 443,
+      "tag": "outage-efd948ed6f3e0786",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.108.112.28.2.clients.your-server.de"
+      },
+      "type": "vless",
+      "uuid": "2f96b2b2-a5f5-417b-a5c5-77e106abcd02"
+    },
+    {
+      "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "sclass-c2.catcat321.com",
       "server_port": 20003,
@@ -137,22 +130,6 @@
     },
     {
       "network": "tcp",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "tag": "outage-8a38826c1e51c9ce",
-      "type": "vless",
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
-    },
-    {
-      "network": "tcp",
-      "server": "51.44.62.97",
-      "server_port": 22222,
-      "tag": "outage-7024ffd6ecf21fef",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "217.217.222.230",
       "server_port": 20003,
@@ -165,6 +142,14 @@
       "server": "45.135.228.80",
       "server_port": 443,
       "tag": "outage-0b1d57ada5e7738c",
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "UX82473651",
+      "server": "logical-kodiak.otter826.click",
+      "server_port": 443,
+      "tag": "outage-6fd41709165ff634",
       "type": "trojan"
     },
     {
@@ -185,17 +170,16 @@
       "interval": "10m",
       "outbounds": [
         "outage-a1f50aa4d393a193",
-        "outage-8f2e676d18346128",
         "outage-de18fd1869e47518",
         "outage-a3d74bbfa6f6ac2a",
         "outage-541ba08ba0baa794",
+        "outage-efd948ed6f3e0786",
         "outage-4f1301081ab8eb69",
         "outage-26d970e0e5b88489",
         "outage-4b657979050fd037",
-        "outage-8a38826c1e51c9ce",
-        "outage-7024ffd6ecf21fef",
         "outage-d16670f9a7ed10a9",
         "outage-0b1d57ada5e7738c",
+        "outage-6fd41709165ff634",
         "outage-ed2c75867d9cf665"
       ],
       "tag": "outage-auto",
