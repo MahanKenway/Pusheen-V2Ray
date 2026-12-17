@@ -1,10 +1,10 @@
 {
   "by_protocol": {
-    "trojan": 7,
+    "trojan": 8,
     "vless": 12
   },
-  "count": 19,
-  "created_at": "2026-12-17T13:41:44.587525+00:00",
+  "count": 20,
+  "created_at": "2026-12-17T18:41:29.340597+00:00",
   "evidence": "recent successful TCP reachability with tighter anti-concentration policy",
   "max_evidence_age_hours": 72,
   "notice": "A receipt records why the item is eligible for this tier at publication time. It does not disclose hostnames, credentials, raw URIs, or guarantee availability from another network.",
@@ -15,6 +15,13 @@
       "latest_source_id": "iboxz-vless-probationary",
       "protocol": "vless",
       "transport_family": "vless:ws:tls"
+    },
+    {
+      "id": "ed845790ffdc8599",
+      "inclusion": "selected from recent TCP-reachability evidence after tighter source, protocol, endpoint, and transport anti-concentration policy",
+      "latest_source_id": "farid-iran-trojan-probationary",
+      "protocol": "trojan",
+      "transport_family": "trojan:ws:tls"
     },
     {
       "id": "de18fd1869e47518",

@@ -33,6 +33,25 @@
     },
     {
       "network": "tcp",
+      "password": "mitivpn",
+      "server": "45.130.125.220",
+      "server_port": 443,
+      "tag": "outage-ed845790ffdc8599",
+      "tls": {
+        "enabled": true,
+        "server_name": "linkkon-a.ir"
+      },
+      "transport": {
+        "headers": {
+          "Host": "linkkon-a.ir"
+        },
+        "path": "index.html=mitivpn",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "104.24.24.104",
       "server_port": 443,
       "tag": "outage-de18fd1869e47518",
@@ -165,6 +184,7 @@
       "interval": "10m",
       "outbounds": [
         "outage-a1f50aa4d393a193",
+        "outage-ed845790ffdc8599",
         "outage-de18fd1869e47518",
         "outage-a3d74bbfa6f6ac2a",
         "outage-541ba08ba0baa794",

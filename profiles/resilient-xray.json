@@ -53,6 +53,30 @@
       "tag": "resilient-a1f50aa4d393a193"
     },
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "45.130.125.220",
+            "password": "mitivpn",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "linkkon-a.ir"
+        },
+        "wsSettings": {
+          "path": "index.html=mitivpn"
+        }
+      },
+      "tag": "resilient-ed845790ffdc8599"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -521,6 +545,31 @@
       "settings": {
         "vnext": [
           {
+            "address": "london1.herfeishoo20.com",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "none",
+        "wsSettings": {
+          "path": "/"
+        }
+      },
+      "tag": "resilient-55e3ee1850128739"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "48.102.167.68",
             "port": 443,
             "users": [
@@ -676,6 +725,35 @@
       "tag": "resilient-851667b29f5a99db"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "fi12.h1cloud.net",
+            "port": 25346,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "eb49d7c0-b97f-470a-86eb-323587467980"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w",
+          "serverName": "cdn-fi.floweb.club",
+          "shortId": "f4b172a5760c2a5a"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-0d0006b7262d024d"
+    },
+    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -741,6 +819,32 @@
         }
       },
       "tag": "resilient-ed2c75867d9cf665"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "static.237.152.62.46.clients.your-server.de",
+            "port": 8009,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "d5d738da-85e7-5ed0-fad0-491488c77ccf"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "hy.cksurge.ir"
+        }
+      },
+      "tag": "resilient-d443eb199cbe11f0"
     },
     {
       "protocol": "vless",
@@ -950,35 +1054,6 @@
         "security": "none"
       },
       "tag": "resilient-396c90d23178d306"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "cloud-de04.dynv6.net",
-            "port": 8443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "1d1eda2e-0bd7-4478-877b-1c5425c6c4dd"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38",
-          "serverName": "tradingview.com",
-          "shortId": "8f3c6e2a1b5d4f09"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-e81e0c0eac9ca2b8"
     },
     {
       "protocol": "blackhole",
