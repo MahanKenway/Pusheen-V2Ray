@@ -135,6 +135,30 @@
       "tag": "resilient-57fa901d3d42f7ca"
     },
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "proxy.csctvawtfagent.com",
+            "password": "SvCfTrojanbcdd0a945ddc",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "proxy.csctvawtfagent.com"
+        },
+        "wsSettings": {
+          "path": "/trojan-cf"
+        }
+      },
+      "tag": "resilient-2baae968e7d65b41"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -343,6 +367,30 @@
       "tag": "resilient-47b515f639b3465a"
     },
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "132.243.223.7",
+            "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": "ajv"
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "fl.global-cdn.org"
+        }
+      },
+      "tag": "resilient-34fd9de4edf4a422"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -465,6 +513,34 @@
         "security": "none"
       },
       "tag": "resilient-7024ffd6ecf21fef"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "54.37.136.194",
+            "port": 2053,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "9958519e-fd0b-4e73-8169-68d807f35c69"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8",
+          "serverName": "www.apple.com",
+          "shortId": "c11f8da39d01266b"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-f5a8b8639fb2bbab"
     },
     {
       "protocol": "trojan",
@@ -622,6 +698,34 @@
         "security": "reality"
       },
       "tag": "resilient-d00919b593d728c5"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "sawyers-debrief.sports-streams.org",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "b9ab769a-f52a-4b95-bda7-5bdc81d16f48"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
+          "serverName": "www.samsung.com"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-bffe756d34fba48c"
     },
     {
       "protocol": "vless",
@@ -851,34 +955,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "sawyers-debrief.sports-streams.org",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "c26ad11c-958d-427c-a027-89fbe073e84c"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4",
-          "serverName": "play.google.com"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-5f8da9fc49bf5165"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "www.pexqelo.ir",
             "port": 443,
             "users": [
@@ -1032,28 +1108,6 @@
         "security": "none"
       },
       "tag": "resilient-111b5218eaf958f7"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "cbc76343297e2be3.4c6.ir",
-            "port": 8151,
-            "users": [
-              {
-                "encryption": "mlkem768x25519plus.native.0rtt.hEHK6gXm31kU_QyyqaYlUqOnUJIUco3qcI9NfzUk_UE",
-                "id": "f407b094-6763-4401-ad01-84d930ec0946"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-396c90d23178d306"
     },
     {
       "protocol": "blackhole",
