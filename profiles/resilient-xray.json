@@ -665,6 +665,33 @@
       "settings": {
         "vnext": [
           {
+            "address": "196.198.111.234",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "6b128932-v4.cervantes.org.uk"
+        }
+      },
+      "tag": "resilient-02d8c90d8e54672d"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "185.121.179.122",
             "port": 443,
             "users": [
@@ -1085,6 +1112,34 @@
       "settings": {
         "vnext": [
           {
+            "address": "p2real4.greewebservices.ir",
+            "port": 1340,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "fb1d2d8a-d9bd-496f-9d5f-f179cbd00123"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "ios",
+          "publicKey": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
+          "serverName": "play.googleapis.com",
+          "shortId": "9b60d3"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-47ca083d3d4930ee"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "dl.1.uploadeliasiran01.ir",
             "port": 443,
             "users": [
@@ -1107,35 +1162,6 @@
         "security": "reality"
       },
       "tag": "resilient-e14e2587d154c6e9"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "leviko-nl0887.shopingggg.ir",
-            "port": 23576,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "48ff2b70-e180-582f-8866-d9a2edeed5f5"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
-          "serverName": "fuck.rkn",
-          "shortId": "01"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-a9ac9b6d3fa6c867"
     },
     {
       "protocol": "blackhole",
