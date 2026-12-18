@@ -77,6 +77,31 @@
       "tag": "resilient-ed845790ffdc8599"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "104.19.229.21",
+            "port": 2095,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "ed809ef1-338d-4355-b9e8-2de0e522202f"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "httpupgradeSettings": {
+          "path": "/"
+        },
+        "network": "httpupgrade",
+        "security": "none"
+      },
+      "tag": "resilient-0634cbf385b7d727"
+    },
+    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -745,23 +770,6 @@
       "tag": "resilient-bffe756d34fba48c"
     },
     {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "217.217.222.230",
-            "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
-            "port": 20003
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-1aad0e97b844f012"
-    },
-    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -913,6 +921,30 @@
         "security": "reality"
       },
       "tag": "resilient-90fd29a57641bbed"
+    },
+    {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "gta.xelviro.ir",
+            "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
+            "port": 2087
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "gtavi.xelviro.ir"
+        },
+        "wsSettings": {
+          "path": "/wss"
+        }
+      },
+      "tag": "resilient-086c57efac2e74df"
     },
     {
       "protocol": "trojan",
