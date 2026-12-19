@@ -14,25 +14,6 @@
   "outbounds": [
     {
       "network": "tcp",
-      "server": "172.67.160.81",
-      "server_port": 443,
-      "tag": "outage-a1f50aa4d393a193",
-      "tls": {
-        "enabled": true,
-        "server_name": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "user-svc-475c3f-gw.dev-team-4664ae.workers.dev"
-        },
-        "path": "/1180286ff800fff7?ed=2560",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "fcb837fd-eb72-4944-b09a-2342188a41f3"
-    },
-    {
-      "network": "tcp",
       "password": "mitivpn",
       "server": "45.130.125.220",
       "server_port": 443,
@@ -67,6 +48,33 @@
         "path": "/assignment",
         "type": "ws"
       },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "xhl549341",
+      "server": "104.18.43.174",
+      "server_port": 443,
+      "tag": "outage-6253bc5729f43dd9",
+      "tls": {
+        "enabled": true,
+        "server_name": "tro.baiyi.cloudns.org"
+      },
+      "transport": {
+        "headers": {
+          "Host": "tro.baiyi.cloudns.org"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "dHv013vydkcElOjBP24jhj",
+      "server": "107.174.218.92",
+      "server_port": 8443,
+      "tag": "outage-947a4150ee4230ab",
       "type": "trojan"
     },
     {
@@ -129,11 +137,22 @@
     },
     {
       "network": "tcp",
-      "server": "65.109.182.74",
-      "server_port": 8585,
-      "tag": "outage-8a38826c1e51c9ce",
+      "server": "95.129.232.184",
+      "server_port": 443,
+      "tag": "outage-35abd958010cb7de",
+      "tls": {
+        "enabled": true,
+        "server_name": "global.prem-ai.shop"
+      },
+      "transport": {
+        "headers": {
+          "Host": "global.prem-ai.shop"
+        },
+        "path": "/gateway/v1/ws/7b101e2ddcdc731ab25531e04f964444",
+        "type": "ws"
+      },
       "type": "vless",
-      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
+      "uuid": "a7ae3a6d-794e-4da0-b6f5-b9ad1f16dc65"
     },
     {
       "network": "tcp",
@@ -153,6 +172,25 @@
         "type": "ws"
       },
       "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "18.173.205.64",
+      "server_port": 443,
+      "tag": "outage-b338c0813ca54329",
+      "tls": {
+        "enabled": true,
+        "server_name": "d3e9xpkxn4ew73.cloudfront.net"
+      },
+      "transport": {
+        "headers": {
+          "Host": "d3e9xpkxn4ew73.cloudfront.net"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -199,43 +237,24 @@
       "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
     },
     {
-      "network": "tcp",
-      "password": "UX82473651",
-      "server": "logical-kodiak.otter826.click",
-      "server_port": 443,
-      "tag": "outage-f514df90b34478cb",
-      "tls": {
-        "enabled": true
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "password": "UX82473651",
-      "server": "45.135.228.80",
-      "server_port": 443,
-      "tag": "outage-0b1d57ada5e7738c",
-      "type": "trojan"
-    },
-    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
-        "outage-a1f50aa4d393a193",
         "outage-ed845790ffdc8599",
         "outage-f2221825917f479c",
+        "outage-6253bc5729f43dd9",
+        "outage-947a4150ee4230ab",
         "outage-2baae968e7d65b41",
         "outage-a3d74bbfa6f6ac2a",
         "outage-541ba08ba0baa794",
         "outage-efd948ed6f3e0786",
-        "outage-8a38826c1e51c9ce",
+        "outage-35abd958010cb7de",
         "outage-406564f875f37411",
+        "outage-b338c0813ca54329",
         "outage-84a5c25db0d11fe9",
         "outage-e1c0942cf4644a2f",
-        "outage-d751f46f88d5d30f",
-        "outage-f514df90b34478cb",
-        "outage-0b1d57ada5e7738c"
+        "outage-d751f46f88d5d30f"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
