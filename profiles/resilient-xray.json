@@ -216,30 +216,6 @@
       "tag": "resilient-2baae968e7d65b41"
     },
     {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "ipfast.kingmna.com",
-            "password": "SiFvGI5bX01GGtGOJ2_nxA",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "cdn.akamai.steamstatic.com"
-        },
-        "wsSettings": {
-          "path": "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
-        }
-      },
-      "tag": "resilient-a3d74bbfa6f6ac2a"
-    },
-    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -318,6 +294,64 @@
         }
       },
       "tag": "resilient-786fc2b454d0f315"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "151.245.74.121",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "e9a26cdb-9557-4575-971b-49ce16f905ac"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+          "serverName": "anytype.io",
+          "shortId": "eb3f70d5c2adb308"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-6512723b0293ee17"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "48.102.202.183",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "Dtr_Vep-C3_LsBDGgwZ9sfBfpWcUp_SwMB_fnya5IDo",
+          "serverName": "lesson178.schoolpizorbz.xyz",
+          "shortId": "5167e6149ceb3334"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-e70a4b878d15ce34"
     },
     {
       "protocol": "vless",
@@ -915,35 +949,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "77.83.247.149",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "serverName": "www.cloudflare.com",
-          "shortId": "1b430b2d"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-71367ba70d601e8c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "144.31.171.20",
             "port": 443,
             "users": [
@@ -1054,52 +1059,6 @@
         "security": "reality"
       },
       "tag": "resilient-6cac9905eaaa838a"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "45.135.228.80",
-            "password": "UX82473651",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-0b1d57ada5e7738c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "66.90.116.78",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "29fa207c-e157-4aac-b0fb-1eda28031788"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I",
-          "serverName": "www.apple.com",
-          "shortId": "e148f71a25c7f167"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-90fd29a57641bbed"
     },
     {
       "protocol": "vless",
