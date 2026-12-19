@@ -229,44 +229,6 @@
       "type": "trojan"
     },
     {
-      "network": "tcp",
-      "server": "momi.clinickazadi.ir",
-      "server_port": 443,
-      "tag": "outage-498ff47c4f8c1174",
-      "tls": {
-        "enabled": true,
-        "server_name": "momi.clinickazadi.ir"
-      },
-      "transport": {
-        "headers": {
-          "Host": "momi.clinickazadi.ir"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "f3459acc-b7ff-a62c-f10b-0f7922a80ab6"
-    },
-    {
-      "network": "tcp",
-      "server": "mom.modernstore3.ir",
-      "server_port": 443,
-      "tag": "outage-5facd649016847d0",
-      "tls": {
-        "enabled": true,
-        "server_name": "mom.modernstore3.ir"
-      },
-      "transport": {
-        "headers": {
-          "Host": "mom.modernstore3.ir"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "f3459acc-b7ff-a62c-f10b-0f7922a80ab6"
-    },
-    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
@@ -284,9 +246,7 @@
         "outage-b338c0813ca54329",
         "outage-84a5c25db0d11fe9",
         "outage-e1c0942cf4644a2f",
-        "outage-f514df90b34478cb",
-        "outage-498ff47c4f8c1174",
-        "outage-5facd649016847d0"
+        "outage-f514df90b34478cb"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
