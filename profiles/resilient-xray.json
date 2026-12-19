@@ -713,6 +713,56 @@
       "tag": "resilient-52344311d78411fd"
     },
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "sclass-c2.catcat321.com",
+            "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+            "port": 20003
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "hk.catxstar.com"
+        }
+      },
+      "tag": "resilient-e1c0942cf4644a2f"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "191.217.215.228",
+            "port": 2096,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "fbe22815-0718-4eae-816f-e91c67d15b54"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "st3b6e5.rumedia-cdn.com"
+        },
+        "wsSettings": {
+          "path": "/cdn/v3/live"
+        }
+      },
+      "tag": "resilient-d751f46f88d5d30f"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -873,6 +923,35 @@
         "security": "reality"
       },
       "tag": "resilient-71367ba70d601e8c"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "144.31.171.20",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "743064d5-f1d6-4c04-bc2d-280eb047a750"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": ""
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "pl2.omgcloud.ru"
+        }
+      },
+      "tag": "resilient-620587b29f3f3861"
     },
     {
       "protocol": "vless",
@@ -1076,6 +1155,64 @@
         }
       },
       "tag": "resilient-d443eb199cbe11f0"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "tr.storevpn.shop",
+            "port": 32453,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "f1f4556e-fb1a-4a61-b3cc-a982669b91a7"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "EAbHDypncOIm7SY3o9c36dL9FOdldcJIm8CSlFQSsgU",
+          "serverName": "www.cloudflare.com",
+          "shortId": "871c79e64aacf132"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-4382f2d8946dc0c4"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.9.120.46",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "_PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ",
+          "serverName": "805c0et.il1.safetunn.shop",
+          "shortId": "f29a40c384d08fe7"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-404f46a2a37362be"
     },
     {
       "protocol": "vless",
@@ -1307,6 +1444,33 @@
         "security": "reality"
       },
       "tag": "resilient-e14e2587d154c6e9"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "one.alpheratzz.org",
+            "port": 8443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "usr-6b09ce88-api-v3.alcors.net"
+        }
+      },
+      "tag": "resilient-3d65a0b8cc759cff"
     },
     {
       "protocol": "blackhole",

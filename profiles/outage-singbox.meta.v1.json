@@ -1,14 +1,14 @@
 {
-  "artifact_hash": "17c337eb8e221dee4583aeae1da92db43f2ebb9c81af10691b3f7e119c558027",
+  "artifact_hash": "6bde8021aead8b934da4279d058bbedc31007a3e4dab75ad9786ca2cef2a8f38",
   "local_behavior": "URLTest probes from the client network every 10m with 200ms tolerance; no direct fallback is present.",
   "notice": "Local URLTest observations are not pipeline evidence and do not guarantee availability from another network.",
-  "outbound_count": 13,
+  "outbound_count": 15,
   "profile_path": "profiles/outage-singbox.json",
   "rejected_by_reason": {
-    "SECURITY_UNSUPPORTED": 11,
-    "TRANSPORT_UNSUPPORTED": 3
+    "SECURITY_UNSUPPORTED": 13,
+    "TRANSPORT_UNSUPPORTED": 4
   },
-  "rejected_count": 14,
+  "rejected_count": 17,
   "runtime": "sing-box >= 1.13.19",
   "schema_version": 1,
   "selection": "outage-diverse TCP-evidence members only"

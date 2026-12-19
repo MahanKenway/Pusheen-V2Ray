@@ -169,6 +169,37 @@
     },
     {
       "network": "tcp",
+      "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
+      "server": "sclass-c2.catcat321.com",
+      "server_port": 20003,
+      "tag": "outage-e1c0942cf4644a2f",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "191.217.215.228",
+      "server_port": 2096,
+      "tag": "outage-d751f46f88d5d30f",
+      "tls": {
+        "enabled": true,
+        "server_name": "st3b6e5.rumedia-cdn.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "st3b6e5.rumedia-cdn.com"
+        },
+        "path": "/cdn/v3/live",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
+    },
+    {
+      "network": "tcp",
       "password": "UX82473651",
       "server": "logical-kodiak.otter826.click",
       "server_port": 443,
@@ -187,23 +218,17 @@
       "type": "trojan"
     },
     {
+      "flow": "xtls-rprx-vision",
       "network": "tcp",
-      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
-      "server": "gta.xelviro.ir",
-      "server_port": 2087,
-      "tag": "outage-086c57efac2e74df",
+      "server": "one.alpheratzz.org",
+      "server_port": 8443,
+      "tag": "outage-3d65a0b8cc759cff",
       "tls": {
         "enabled": true,
-        "server_name": "gtavi.xelviro.ir"
+        "server_name": "usr-6b09ce88-api-v3.alcors.net"
       },
-      "transport": {
-        "headers": {
-          "Host": "gtavi.xelviro.ir"
-        },
-        "path": "/wss",
-        "type": "ws"
-      },
-      "type": "trojan"
+      "type": "vless",
+      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     },
     {
       "idle_timeout": "30m",
@@ -220,9 +245,11 @@
         "outage-8a38826c1e51c9ce",
         "outage-406564f875f37411",
         "outage-84a5c25db0d11fe9",
+        "outage-e1c0942cf4644a2f",
+        "outage-d751f46f88d5d30f",
         "outage-f514df90b34478cb",
         "outage-0b1d57ada5e7738c",
-        "outage-086c57efac2e74df"
+        "outage-3d65a0b8cc759cff"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
