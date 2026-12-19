@@ -102,6 +102,31 @@
       "tag": "resilient-0634cbf385b7d727"
     },
     {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "render.com",
+            "port": 2095,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "ed809ef1-338d-4355-b9e8-2de0e522202f"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "httpupgradeSettings": {
+          "path": "/"
+        },
+        "network": "httpupgrade",
+        "security": "none"
+      },
+      "tag": "resilient-533e3e9c894ae54c"
+    },
+    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -1444,33 +1469,6 @@
         "security": "reality"
       },
       "tag": "resilient-e14e2587d154c6e9"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "one.alpheratzz.org",
-            "port": 8443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "usr-6b09ce88-api-v3.alcors.net"
-        }
-      },
-      "tag": "resilient-3d65a0b8cc759cff"
     },
     {
       "protocol": "blackhole",

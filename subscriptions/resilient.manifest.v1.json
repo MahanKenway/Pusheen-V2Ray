@@ -1,5 +1,5 @@
 {
-  "artifact_hash": "256835a3caf46c8cb3c594b6c3fabe5ad11ab0a98bcb2a080fd97a664de42854",
+  "artifact_hash": "d71923e5ee654aa43cc24518a5f3c29d5675225466928b815a8f24e03a7ffa75",
   "by_protocol": {
     "trojan": 13,
     "vless": 42
@@ -17,16 +17,16 @@
     "trojan:tcp:tls": 3,
     "trojan:ws:tls": 6,
     "vless:grpc:tls": 3,
-    "vless:httpupgrade:none": 1,
+    "vless:httpupgrade:none": 2,
     "vless:tcp:none": 5,
     "vless:tcp:reality": 22,
-    "vless:tcp:tls": 6,
+    "vless:tcp:tls": 5,
     "vless:ws:none": 1,
     "vless:ws:tls": 4
   },
-  "created_at": "2026-12-19T01:37:38.323950+00:00",
+  "created_at": "2026-12-19T06:56:39.347872+00:00",
   "notice": "Recent TCP-reachability evidence from the validator origin with anti-concentration selection; not an end-to-end or Iran-availability guarantee.",
-  "reachable_count": 64,
+  "reachable_count": 67,
   "schema_version": 1,
   "selected_count": 55,
   "selection": {
@@ -36,7 +36,9 @@
     "max_source_share": 0.5,
     "max_transport_family_share": 0.5
   },
-  "snapshot_id": "20261219T013738Z-256835a3caf4",
-  "source_errors": {},
+  "snapshot_id": "20261219T065639Z-d71923e5ee65",
+  "source_errors": {
+    "ebrasha-trojan-probationary": "SOURCE_HTTP_404"
+  },
   "tier": "tcp-reachable-diverse-v1"
 }
