@@ -137,6 +137,25 @@
     },
     {
       "network": "tcp",
+      "server": "191.217.215.228",
+      "server_port": 2096,
+      "tag": "outage-0e3641d55964eca3",
+      "tls": {
+        "enabled": true,
+        "server_name": "st3b6e5.rumedia-cdn.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "st3b6e5.rumedia-cdn.com"
+        },
+        "path": "/cdn/v3/live",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
+    },
+    {
+      "network": "tcp",
       "server": "95.129.232.184",
       "server_port": 443,
       "tag": "outage-35abd958010cb7de",
@@ -219,22 +238,41 @@
     },
     {
       "network": "tcp",
-      "server": "191.217.215.228",
-      "server_port": 2096,
-      "tag": "outage-d751f46f88d5d30f",
+      "server": "momi.clinickazadi.ir",
+      "server_port": 443,
+      "tag": "outage-498ff47c4f8c1174",
       "tls": {
         "enabled": true,
-        "server_name": "st3b6e5.rumedia-cdn.com"
+        "server_name": "momi.clinickazadi.ir"
       },
       "transport": {
         "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
+          "Host": "momi.clinickazadi.ir"
         },
-        "path": "/cdn/v3/live",
+        "path": "/",
         "type": "ws"
       },
       "type": "vless",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
+      "uuid": "f3459acc-b7ff-a62c-f10b-0f7922a80ab6"
+    },
+    {
+      "network": "tcp",
+      "server": "mom.modernstore3.ir",
+      "server_port": 443,
+      "tag": "outage-5facd649016847d0",
+      "tls": {
+        "enabled": true,
+        "server_name": "mom.modernstore3.ir"
+      },
+      "transport": {
+        "headers": {
+          "Host": "mom.modernstore3.ir"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "f3459acc-b7ff-a62c-f10b-0f7922a80ab6"
     },
     {
       "idle_timeout": "30m",
@@ -249,12 +287,14 @@
         "outage-a3d74bbfa6f6ac2a",
         "outage-541ba08ba0baa794",
         "outage-efd948ed6f3e0786",
+        "outage-0e3641d55964eca3",
         "outage-35abd958010cb7de",
         "outage-406564f875f37411",
         "outage-b338c0813ca54329",
         "outage-84a5c25db0d11fe9",
         "outage-e1c0942cf4644a2f",
-        "outage-d751f46f88d5d30f"
+        "outage-498ff47c4f8c1174",
+        "outage-5facd649016847d0"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
