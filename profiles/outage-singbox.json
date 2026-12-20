@@ -33,6 +33,25 @@
     },
     {
       "network": "tcp",
+      "server": "8.6.112.0",
+      "server_port": 443,
+      "tag": "outage-53dfc8360a22eb5c",
+      "tls": {
+        "enabled": true,
+        "server_name": "worker3.cexewob845.workers.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "worker3.cexewob845.workers.dev"
+        },
+        "path": "/Nu2VsE5wrioADb0C",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "eac64826-e281-49c2-88bf-cd0078675b09"
+    },
+    {
+      "network": "tcp",
       "server": "172.67.155.65",
       "server_port": 8443,
       "tag": "outage-32de42f293c6a536",
@@ -264,17 +283,6 @@
     },
     {
       "network": "tcp",
-      "password": "UX82473651",
-      "server": "logical-kodiak.otter826.click",
-      "server_port": 443,
-      "tag": "outage-f514df90b34478cb",
-      "tls": {
-        "enabled": true
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
       "server": "gta.xelviro.ir",
       "server_port": 2087,
@@ -298,6 +306,7 @@
       "interval": "10m",
       "outbounds": [
         "outage-ed845790ffdc8599",
+        "outage-53dfc8360a22eb5c",
         "outage-32de42f293c6a536",
         "outage-b8d7aa77f80e9eff",
         "outage-3ab9ba7d2f3c3936",
@@ -312,7 +321,6 @@
         "outage-55e3ee1850128739",
         "outage-e1c0942cf4644a2f",
         "outage-02d8c90d8e54672d",
-        "outage-f514df90b34478cb",
         "outage-086c57efac2e74df"
       ],
       "tag": "outage-auto",

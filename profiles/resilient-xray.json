@@ -52,6 +52,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "8.6.112.0",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "eac64826-e281-49c2-88bf-cd0078675b09"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "worker3.cexewob845.workers.dev"
+        },
+        "wsSettings": {
+          "path": "/Nu2VsE5wrioADb0C"
+        }
+      },
+      "tag": "resilient-53dfc8360a22eb5c"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "172.67.155.65",
             "port": 8443,
             "users": [
@@ -259,35 +288,6 @@
       "tag": "resilient-6253bc5729f43dd9"
     },
     {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "5.161.18.186",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "3c86ce8d-764e-4268-8271-2b6315919a4c"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-          "serverName": "www.ya.ru",
-          "shortId": "82ac653a007b1ae8"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-57fa901d3d42f7ca"
-    },
-    {
       "protocol": "trojan",
       "settings": {
         "servers": [
@@ -327,6 +327,35 @@
         }
       },
       "tag": "resilient-2baae968e7d65b41"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "5.161.29.23",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "cdb5ab76-8610-45d9-b22d-dbb351e2b135"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "firefox",
+          "publicKey": "IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk",
+          "serverName": "www.python.org",
+          "shortId": "f79125b987dc2e81"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-8ea06256db150a41"
     },
     {
       "protocol": "vless",
@@ -803,35 +832,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "48.102.167.68",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "9f6cb107-93db-4b1a-baf8-8b557d9f0921"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "firefox",
-          "publicKey": "JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8",
-          "serverName": "www.asus.com",
-          "shortId": "b79e34c67850ba15"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-52344311d78411fd"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "77.92.157.140",
             "port": 443,
             "users": [
@@ -985,26 +985,6 @@
         "security": "reality"
       },
       "tag": "resilient-0790ebae0df81a2d"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "logical-kodiak.otter826.click",
-            "password": "UX82473651",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false
-        }
-      },
-      "tag": "resilient-f514df90b34478cb"
     },
     {
       "protocol": "vless",
