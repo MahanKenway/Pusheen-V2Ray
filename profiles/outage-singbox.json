@@ -14,22 +14,22 @@
   "outbounds": [
     {
       "network": "tcp",
-      "password": "mitivpn",
-      "server": "45.130.125.220",
-      "server_port": 443,
-      "tag": "outage-ed845790ffdc8599",
+      "server": "170.114.45.6",
+      "server_port": 2096,
+      "tag": "outage-d9576b491239193c",
       "tls": {
         "enabled": true,
-        "server_name": "linkkon-a.ir"
+        "server_name": "pcloud.z-tas.com"
       },
       "transport": {
         "headers": {
-          "Host": "linkkon-a.ir"
+          "Host": "pcloud.z-tas.com"
         },
-        "path": "index.html=mitivpn",
+        "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
         "type": "ws"
       },
-      "type": "trojan"
+      "type": "vless",
+      "uuid": "efd11a89-7506-44ce-95b6-6654859f155b"
     },
     {
       "network": "tcp",
@@ -123,6 +123,19 @@
       "uuid": "e5cc16a6-ea42-46b2-82ae-ad2157e1641b"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "5.78.28.39",
+      "server_port": 443,
+      "tag": "outage-4e44a8164856e278",
+      "tls": {
+        "enabled": true,
+        "server_name": "y0ag4t.qevdul.ir"
+      },
+      "type": "vless",
+      "uuid": "7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30"
+    },
+    {
       "network": "tcp",
       "password": "xhl549341",
       "server": "104.18.43.174",
@@ -167,25 +180,6 @@
         "type": "ws"
       },
       "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "server": "191.217.215.228",
-      "server_port": 2096,
-      "tag": "outage-0e3641d55964eca3",
-      "tls": {
-        "enabled": true,
-        "server_name": "st3b6e5.rumedia-cdn.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        },
-        "path": "/cdn/v3/live",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
     },
     {
       "network": "tcp",
@@ -246,18 +240,6 @@
     },
     {
       "network": "tcp",
-      "server": "london1.herfeishoo20.com",
-      "server_port": 443,
-      "tag": "outage-55e3ee1850128739",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "05c1e0ae-20b2-497e-b3fb-4ec61d80c005"
-    },
-    {
-      "network": "tcp",
       "password": "ca71cf46-cebd-42f1-8c1f-42f60dac6246",
       "server": "sclass-c2.catcat321.com",
       "server_port": 20003,
@@ -305,20 +287,19 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
-        "outage-ed845790ffdc8599",
+        "outage-d9576b491239193c",
         "outage-53dfc8360a22eb5c",
         "outage-32de42f293c6a536",
         "outage-b8d7aa77f80e9eff",
         "outage-3ab9ba7d2f3c3936",
         "outage-f532737a44ee3380",
+        "outage-4e44a8164856e278",
         "outage-6253bc5729f43dd9",
         "outage-947a4150ee4230ab",
         "outage-2baae968e7d65b41",
-        "outage-0e3641d55964eca3",
         "outage-35abd958010cb7de",
         "outage-406564f875f37411",
         "outage-b338c0813ca54329",
-        "outage-55e3ee1850128739",
         "outage-e1c0942cf4644a2f",
         "outage-02d8c90d8e54672d",
         "outage-086c57efac2e74df"
