@@ -33,6 +33,21 @@
     },
     {
       "network": "tcp",
+      "password": "bpb-trojan",
+      "server": "104.26.5.57",
+      "server_port": 443,
+      "tag": "outage-a314e2662b568711",
+      "transport": {
+        "headers": {
+          "Host": "kargar001.pages.dev"
+        },
+        "path": "/tr",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "8.6.112.0",
       "server_port": 443,
       "tag": "outage-53dfc8360a22eb5c",
@@ -244,19 +259,6 @@
       "type": "trojan"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "server": "196.198.111.234",
-      "server_port": 8443,
-      "tag": "outage-02d8c90d8e54672d",
-      "tls": {
-        "enabled": true,
-        "server_name": "6b128932-v4.cervantes.org.uk"
-      },
-      "type": "vless",
-      "uuid": "adef9c8a-7d40-45c6-86a5-83aa26990e25"
-    },
-    {
       "network": "tcp",
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "server": "156.226.174.41",
@@ -293,6 +295,7 @@
       "interval": "10m",
       "outbounds": [
         "outage-d9576b491239193c",
+        "outage-a314e2662b568711",
         "outage-53dfc8360a22eb5c",
         "outage-32de42f293c6a536",
         "outage-b8d7aa77f80e9eff",
@@ -306,7 +309,6 @@
         "outage-f925d56ffcb15511",
         "outage-b716eb5f2b94ab66",
         "outage-e1c0942cf4644a2f",
-        "outage-02d8c90d8e54672d",
         "outage-1ef4fba2b3a2ccd4",
         "outage-086c57efac2e74df"
       ],

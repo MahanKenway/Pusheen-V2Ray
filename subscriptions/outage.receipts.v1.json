@@ -1,10 +1,10 @@
 {
   "by_protocol": {
     "trojan": 9,
-    "vless": 21
+    "vless": 20
   },
-  "count": 30,
-  "created_at": "2026-12-21T07:25:38.793882+00:00",
+  "count": 29,
+  "created_at": "2026-12-21T17:08:31.611565+00:00",
   "evidence": "recent successful TCP reachability with tighter anti-concentration policy",
   "max_evidence_age_hours": 72,
   "notice": "A receipt records why the item is eligible for this tier at publication time. It does not disclose hostnames, credentials, raw URIs, or guarantee availability from another network.",
@@ -15,6 +15,13 @@
       "latest_source_id": "farid-iran-vless-probationary",
       "protocol": "vless",
       "transport_family": "vless:ws:tls"
+    },
+    {
+      "id": "a314e2662b568711",
+      "inclusion": "selected from recent TCP-reachability evidence after tighter source, protocol, endpoint, and transport anti-concentration policy",
+      "latest_source_id": "farid-iran-trojan-probationary",
+      "protocol": "trojan",
+      "transport_family": "trojan:ws:none"
     },
     {
       "id": "71cef4798f121e2c",
@@ -176,20 +183,6 @@
       "latest_source_id": "farid-iran-trojan-probationary",
       "protocol": "trojan",
       "transport_family": "trojan:tcp:tls"
-    },
-    {
-      "id": "02d8c90d8e54672d",
-      "inclusion": "selected from recent TCP-reachability evidence after tighter source, protocol, endpoint, and transport anti-concentration policy",
-      "latest_source_id": "iboxz-vless-probationary",
-      "protocol": "vless",
-      "transport_family": "vless:tcp:tls"
-    },
-    {
-      "id": "33e0c43a456eafd0",
-      "inclusion": "selected from recent TCP-reachability evidence after tighter source, protocol, endpoint, and transport anti-concentration policy",
-      "latest_source_id": "farid-iran-trojan-probationary",
-      "protocol": "trojan",
-      "transport_family": "trojan:grpc:tls"
     },
     {
       "id": "cce7b2e295b4324a",
