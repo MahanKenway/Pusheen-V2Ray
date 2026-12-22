@@ -8,12 +8,12 @@
   },
   "feeds": {
     "balanced": {
-      "count": 72,
+      "count": 71,
       "evidence": "recent TCP reachability only",
       "max_evidence_age_hours": 72,
       "published": true,
       "reason": null,
-      "snapshot_id": "20261221T233907Z-60cbbb63622f",
+      "snapshot_id": "20261222T042219Z-630cc082e4a9",
       "variants": [
         "reachable",
         "reachable-fast",
@@ -24,43 +24,43 @@
       ]
     },
     "outage_diverse": {
-      "count": 30,
+      "count": 33,
       "evidence": "recent TCP reachability with tighter source, protocol, endpoint, and transport concentration caps",
       "max_evidence_age_hours": 72,
       "path": "subscriptions/outage.txt",
       "published": true,
       "reason": null,
-      "receipt_count": 30,
+      "receipt_count": 33,
       "receipt_path": "subscriptions/outage.receipts.v1.json",
       "receipt_published": true,
       "receipt_reason": null,
       "selection_notice": "Designed to reduce shared failure modes; not evidence from inside Iran and not a shutdown-availability guarantee.",
       "singbox_profile": {
-        "artifact_hash": "e09ff6d80829e5dcc143c1dc48bd7e1ea5505a9feb403e2b11502c0d740189bf",
-        "count": 17,
+        "artifact_hash": "c3fd67cbf964448e1780b1abb079445c6ad7b3d96ad6f5dc4095c37f8be6104a",
+        "count": 19,
         "path": "profiles/outage-singbox.json",
         "published": true,
         "reason": null,
-        "rejected_count": 13
+        "rejected_count": 14
       },
-      "snapshot_id": "20261221T233907Z-020bb17893d7"
+      "snapshot_id": "20261222T042219Z-0ee1ab096ffa"
     },
     "primary": {
-      "count": 72,
+      "count": 71,
       "evidence": "recent TCP reachability only",
       "max_evidence_age_hours": 72,
       "minimum_target": 100,
       "path": "subscriptions/all.txt",
       "published": true,
       "reason": null,
-      "snapshot_id": "20261221T233907Z-60cbbb63622f"
+      "snapshot_id": "20261222T042219Z-630cc082e4a9"
     },
     "resilient": {
-      "count": 50,
+      "count": 49,
       "evidence": "recent TCP reachability with source, protocol, endpoint, and transport anti-concentration",
       "failover_profile": {
-        "artifact_hash": "c2de84bef9fed8e9a7cd1b06a78368dda965493e8864e28883438f3614d56694",
-        "count": 50,
+        "artifact_hash": "86a9d096d6ad78bf59bbbd4565461555533d68927572c1ba80bc7acbe54758b6",
+        "count": 49,
         "path": "profiles/resilient-xray.json",
         "published": true,
         "reason": null
@@ -69,12 +69,12 @@
       "path": "subscriptions/resilient.txt",
       "published": true,
       "reason": null,
-      "receipt_count": 50,
+      "receipt_count": 49,
       "receipt_path": "subscriptions/resilient.receipts.v1.json",
       "receipt_published": true,
       "receipt_reason": null,
       "selection_notice": "This is a common-mode-risk reduction policy, not an Iran-availability or end-to-end guarantee.",
-      "snapshot_id": "20261221T233907Z-bbe25e35a4bc"
+      "snapshot_id": "20261222T042219Z-e29f5c4829aa"
     },
     "strict": {
       "count": 7,
@@ -87,14 +87,11 @@
     }
   },
   "ingestion": {
-    "discovered": 1190,
-    "duplicates": 900,
-    "parsed": 87,
-    "rejected": 203,
-    "source_errors": {
-      "ebrasha-trojan-probationary": "SOURCE_HTTP_404",
-      "raydikal-verified": "SOURCE_TOO_LARGE"
-    }
+    "discovered": 990,
+    "duplicates": 957,
+    "parsed": 29,
+    "rejected": 4,
+    "source_errors": {}
   },
   "notice": "Evidence is time- and validator-origin-specific; availability is not guaranteed.",
   "schema_version": 1,
@@ -123,14 +120,14 @@
         "consecutive_failures": 0,
         "enabled": true,
         "last_accepted_count": 200,
-        "last_checked_at": "2026-12-21T23:39:00.916027+00:00",
+        "last_checked_at": "2026-12-22T04:22:07.065610+00:00",
         "last_discovered_count": 200,
         "last_error_code": null,
         "quarantine_until": null,
         "quarantined": false,
         "source_id": "configforge-vless",
-        "successful_runs": 792,
-        "total_runs": 805
+        "successful_runs": 793,
+        "total_runs": 806
       },
       {
         "consecutive_failures": 166,
@@ -149,53 +146,53 @@
         "consecutive_failures": 0,
         "enabled": true,
         "last_accepted_count": 199,
-        "last_checked_at": "2026-12-21T23:39:00.916027+00:00",
+        "last_checked_at": "2026-12-22T04:22:07.065610+00:00",
         "last_discovered_count": 200,
         "last_error_code": null,
         "quarantine_until": null,
         "quarantined": false,
         "source_id": "farid-iran-trojan-probationary",
-        "successful_runs": 501,
-        "total_runs": 674
+        "successful_runs": 502,
+        "total_runs": 675
       },
       {
         "consecutive_failures": 0,
         "enabled": true,
         "last_accepted_count": 199,
-        "last_checked_at": "2026-12-21T23:39:00.916027+00:00",
+        "last_checked_at": "2026-12-22T04:22:07.065610+00:00",
         "last_discovered_count": 200,
         "last_error_code": null,
         "quarantine_until": null,
         "quarantined": false,
         "source_id": "farid-iran-vless-probationary",
-        "successful_runs": 279,
-        "total_runs": 570
+        "successful_runs": 280,
+        "total_runs": 571
       },
       {
         "consecutive_failures": 0,
         "enabled": true,
         "last_accepted_count": 200,
-        "last_checked_at": "2026-12-21T23:39:00.916027+00:00",
+        "last_checked_at": "2026-12-22T04:22:07.065610+00:00",
         "last_discovered_count": 200,
         "last_error_code": null,
         "quarantine_until": null,
         "quarantined": false,
         "source_id": "iboxz-vless-probationary",
-        "successful_runs": 779,
-        "total_runs": 779
+        "successful_runs": 780,
+        "total_runs": 780
       },
       {
         "consecutive_failures": 0,
         "enabled": true,
         "last_accepted_count": 188,
-        "last_checked_at": "2026-12-21T23:39:00.916027+00:00",
+        "last_checked_at": "2026-12-22T04:22:07.065610+00:00",
         "last_discovered_count": 190,
         "last_error_code": null,
         "quarantine_until": null,
         "quarantined": false,
         "source_id": "matin-hysteria2-probationary",
-        "successful_runs": 786,
-        "total_runs": 786
+        "successful_runs": 787,
+        "total_runs": 787
       },
       {
         "consecutive_failures": 5,
@@ -214,7 +211,7 @@
     "quarantined": 3,
     "total": 8
   },
-  "updated_at": "2026-12-21T23:39:07.850066+00:00",
+  "updated_at": "2026-12-22T04:22:20.204269+00:00",
   "validation": {
     "allocator": {
       "exploration_budget": 2,
