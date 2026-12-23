@@ -94,44 +94,6 @@
     },
     {
       "network": "tcp",
-      "server": "172.67.155.65",
-      "server_port": 8443,
-      "tag": "outage-32de42f293c6a536",
-      "tls": {
-        "enabled": true,
-        "server_name": "lucasjow.us.ci"
-      },
-      "transport": {
-        "headers": {
-          "Host": "lucasjow.us.ci"
-        },
-        "path": "/cart/docs/www/proxyip",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "e6df2095-a73c-4043-8693-8d5a03686870"
-    },
-    {
-      "network": "tcp",
-      "server": "172.64.80.1",
-      "server_port": 443,
-      "tag": "outage-3ab9ba7d2f3c3936",
-      "tls": {
-        "enabled": true,
-        "server_name": "restless-base-fe24.alirezahabibi20009.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "restless-base-fe24.alirezahabibi20009.workers.dev"
-        },
-        "path": "/eyJqdW5rIjoiRjhycEV5WUpJTGZpQSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "4908acbe-485f-4e1c-bb11-5dd04b9f7e88"
-    },
-    {
-      "network": "tcp",
       "server": "104.26.14.111",
       "server_port": 8443,
       "tag": "outage-7ed155ed26c82a9a",
@@ -248,6 +210,27 @@
     },
     {
       "network": "tcp",
+      "server": "13.39.131.225",
+      "server_port": 22224,
+      "tag": "outage-8623ea98cb0eaccf",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "194.77.69.247",
+      "server_port": 443,
+      "tag": "outage-ce9adb14aeaec778",
+      "tls": {
+        "enabled": true,
+        "server_name": "de11.hagrid-connected.com"
+      },
+      "type": "vless",
+      "uuid": "d3ef4b75-1bd6-4e0f-9c85-f30acd846006"
+    },
+    {
+      "network": "tcp",
       "server": "5.9.117.252",
       "server_port": 4433,
       "tag": "outage-524bb3b4186ad06e",
@@ -297,6 +280,19 @@
       "type": "trojan"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "191.217.215.186",
+      "server_port": 2053,
+      "tag": "outage-18057a9254f9f004",
+      "tls": {
+        "enabled": true,
+        "server_name": "191.217.215.186"
+      },
+      "type": "vless",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
+    },
+    {
       "network": "tcp",
       "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
       "server": "156.226.174.41",
@@ -328,6 +324,18 @@
       "type": "trojan"
     },
     {
+      "network": "tcp",
+      "password": "qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3",
+      "server": "186.241.106.5",
+      "server_port": 443,
+      "tag": "outage-269653f0aa661197",
+      "tls": {
+        "enabled": true,
+        "server_name": "186.241.106.5"
+      },
+      "type": "trojan"
+    },
+    {
       "idle_timeout": "30m",
       "interrupt_exist_connections": false,
       "interval": "10m",
@@ -337,8 +345,6 @@
         "outage-53dfc8360a22eb5c",
         "outage-895e634facaceaa0",
         "outage-787862aee326432a",
-        "outage-32de42f293c6a536",
-        "outage-3ab9ba7d2f3c3936",
         "outage-7ed155ed26c82a9a",
         "outage-a859a7b69699d00a",
         "outage-e59faf80c8968628",
@@ -346,11 +352,15 @@
         "outage-98eb1c56071271ef",
         "outage-fdffed87f9e54d81",
         "outage-7ada4c58bc4972e5",
+        "outage-8623ea98cb0eaccf",
+        "outage-ce9adb14aeaec778",
         "outage-524bb3b4186ad06e",
         "outage-b716eb5f2b94ab66",
         "outage-73e3ee81ff3bec3c",
+        "outage-18057a9254f9f004",
         "outage-1ef4fba2b3a2ccd4",
-        "outage-a4d13bb101d54de2"
+        "outage-a4d13bb101d54de2",
+        "outage-269653f0aa661197"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
