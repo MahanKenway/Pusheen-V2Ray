@@ -33,21 +33,6 @@
     },
     {
       "network": "tcp",
-      "password": "bpb-trojan",
-      "server": "104.26.5.57",
-      "server_port": 443,
-      "tag": "outage-a314e2662b568711",
-      "transport": {
-        "headers": {
-          "Host": "kargar001.pages.dev"
-        },
-        "path": "/tr",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "server": "188.114.99.137",
       "server_port": 2083,
       "tag": "outage-9ab3fae388f38dc1",
@@ -208,6 +193,25 @@
     },
     {
       "network": "tcp",
+      "server": "aws16-beee.ir-learn.com",
+      "server_port": 443,
+      "tag": "outage-5e0124442846f174",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws16-beee.ir-learn.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "aws16-beee.ir-learn.com"
+        },
+        "path": "/Cpanel/Api/Logs/key=j5y3isv065cz6h8lyfhtqk5dsfianl9dilnlatetn8bx1mre0tahl7gc6z3zszve",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "fd609c20-40c8-4ac8-a294-28f8a40bc6ad"
+    },
+    {
+      "network": "tcp",
       "server": "15.224.194.155",
       "server_port": 22223,
       "tag": "outage-610866b4e2f37881",
@@ -279,6 +283,18 @@
     },
     {
       "network": "tcp",
+      "password": "zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk=",
+      "server": "lm10.ehsanazizi-speed-server.com",
+      "server_port": 2127,
+      "tag": "outage-d2cd44e0e0de6840",
+      "tls": {
+        "enabled": true,
+        "server_name": "lm10.ehsanazizi-speed-server.com"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "password": "e0e09a65-9868-43de-9265-0af95e8b4dd8",
       "server": "trj.thugiping.com",
       "server_port": 443,
@@ -326,7 +342,6 @@
       "interval": "10m",
       "outbounds": [
         "outage-afad3ee467d5eee2",
-        "outage-a314e2662b568711",
         "outage-9ab3fae388f38dc1",
         "outage-e8da0612301feb7b",
         "outage-5c78d90c9be5ddf7",
@@ -336,11 +351,13 @@
         "outage-98eb1c56071271ef",
         "outage-cff52467e47dac01",
         "outage-d00b915df455babd",
+        "outage-5e0124442846f174",
         "outage-610866b4e2f37881",
         "outage-524bb3b4186ad06e",
         "outage-9bc132538e4ad456",
         "outage-4d955bd6176eedf2",
         "outage-a4d13bb101d54de2",
+        "outage-d2cd44e0e0de6840",
         "outage-f11ef634f0cb097e",
         "outage-269653f0aa661197",
         "outage-b71a1d5a77119ded"
