@@ -132,25 +132,6 @@
     },
     {
       "network": "tcp",
-      "server": "69.46.46.21",
-      "server_port": 443,
-      "tag": "outage-e59faf80c8968628",
-      "tls": {
-        "enabled": true,
-        "server_name": "quartz-atlas-ce77-production.up.railway.app"
-      },
-      "transport": {
-        "headers": {
-          "Host": "quartz-atlas-ce77-production.up.railway.app"
-        },
-        "path": "/ws/ee4705b2-2e68-b5fc-e415-9b5615d01cf0",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "ee4705b2-2e68-b5fc-e415-9b5615d01cf0"
-    },
-    {
-      "network": "tcp",
       "password": "humanity",
       "server": "172.64.152.23",
       "server_port": 443,
@@ -170,25 +151,6 @@
     },
     {
       "network": "tcp",
-      "server": "m3-production-fa8d.up.railway.app",
-      "server_port": 443,
-      "tag": "outage-fdffed87f9e54d81",
-      "tls": {
-        "enabled": true,
-        "server_name": "m3-production-fa8d.up.railway.app"
-      },
-      "transport": {
-        "headers": {
-          "Host": "m3-production-fa8d.up.railway.app"
-        },
-        "path": "/vless",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "ec43c5d5-b6f9-4077-95cf-1450abf48441"
-    },
-    {
-      "network": "tcp",
       "server": "13.37.55.19",
       "server_port": 22223,
       "tag": "outage-7ada4c58bc4972e5",
@@ -200,6 +162,14 @@
       "server": "13.39.131.225",
       "server_port": 22224,
       "tag": "outage-8623ea98cb0eaccf",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "network": "tcp",
+      "server": "3.10.41.235",
+      "server_port": 22223,
+      "tag": "outage-62876a8105dc4b1c",
       "type": "vless",
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
@@ -286,6 +256,25 @@
     },
     {
       "network": "tcp",
+      "password": "e0e09a65-9868-43de-9265-0af95e8b4dd8",
+      "server": "trj.thugiping.com",
+      "server_port": 443,
+      "tag": "outage-f11ef634f0cb097e",
+      "tls": {
+        "enabled": true,
+        "server_name": "grmtrj.thugiping.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "grmtrj.thugiping.com"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "password": "qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3",
       "server": "186.241.106.5",
       "server_port": 443,
@@ -293,6 +282,18 @@
       "tls": {
         "enabled": true,
         "server_name": "186.241.106.5"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "mI7wiFfe88IJluAcsjrTeA",
+      "server": "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir",
+      "server_port": 4075,
+      "tag": "outage-b71a1d5a77119ded",
+      "tls": {
+        "enabled": true,
+        "server_name": "e2295065d9dfa0c4.valfena.ir"
       },
       "type": "trojan"
     },
@@ -308,17 +309,18 @@
         "outage-787862aee326432a",
         "outage-7ed155ed26c82a9a",
         "outage-a859a7b69699d00a",
-        "outage-e59faf80c8968628",
         "outage-98eb1c56071271ef",
-        "outage-fdffed87f9e54d81",
         "outage-7ada4c58bc4972e5",
         "outage-8623ea98cb0eaccf",
+        "outage-62876a8105dc4b1c",
         "outage-524bb3b4186ad06e",
         "outage-b716eb5f2b94ab66",
         "outage-73e3ee81ff3bec3c",
         "outage-4d955bd6176eedf2",
         "outage-a4d13bb101d54de2",
-        "outage-269653f0aa661197"
+        "outage-f11ef634f0cb097e",
+        "outage-269653f0aa661197",
+        "outage-b71a1d5a77119ded"
       ],
       "tag": "outage-auto",
       "tolerance": 200,
