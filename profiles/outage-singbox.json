@@ -48,6 +48,25 @@
     },
     {
       "network": "tcp",
+      "server": "188.114.99.137",
+      "server_port": 2083,
+      "tag": "outage-9ab3fae388f38dc1",
+      "tls": {
+        "enabled": true,
+        "server_name": "site.check-looks.space"
+      },
+      "transport": {
+        "headers": {
+          "Host": "site.check-looks.space"
+        },
+        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "bd6c11e0-0233-4fb1-ba97-8d5f16d7155f"
+    },
+    {
+      "network": "tcp",
       "server": "108.162.193.162",
       "server_port": 443,
       "tag": "outage-e8da0612301feb7b",
@@ -197,14 +216,6 @@
     },
     {
       "network": "tcp",
-      "server": "13.37.55.19",
-      "server_port": 22223,
-      "tag": "outage-7ada4c58bc4972e5",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "network": "tcp",
       "server": "5.9.117.252",
       "server_port": 4433,
       "tag": "outage-524bb3b4186ad06e",
@@ -221,6 +232,19 @@
       },
       "type": "vless",
       "uuid": "ef286b0e-21ed-4e2b-9110-e2ddc7627892"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "server": "196.198.111.190",
+      "server_port": 8443,
+      "tag": "outage-9bc132538e4ad456",
+      "tls": {
+        "enabled": true,
+        "server_name": "usr-6b09ce88-api-v3.alcors.net"
+      },
+      "type": "vless",
+      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5"
     },
     {
       "network": "tcp",
@@ -303,6 +327,7 @@
       "outbounds": [
         "outage-afad3ee467d5eee2",
         "outage-a314e2662b568711",
+        "outage-9ab3fae388f38dc1",
         "outage-e8da0612301feb7b",
         "outage-5c78d90c9be5ddf7",
         "outage-895e634facaceaa0",
@@ -312,8 +337,8 @@
         "outage-cff52467e47dac01",
         "outage-d00b915df455babd",
         "outage-610866b4e2f37881",
-        "outage-7ada4c58bc4972e5",
         "outage-524bb3b4186ad06e",
+        "outage-9bc132538e4ad456",
         "outage-4d955bd6176eedf2",
         "outage-a4d13bb101d54de2",
         "outage-f11ef634f0cb097e",
