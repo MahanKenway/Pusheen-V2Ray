@@ -14,6 +14,25 @@
   "outbounds": [
     {
       "network": "tcp",
+      "password": "humanity",
+      "server": "172.67.180.92",
+      "server_port": 443,
+      "tag": "outage-9badb9ecf992f720",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.multiplydose.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "www.multiplydose.com"
+        },
+        "path": "/assignment",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
       "server": "104.21.227.134",
       "server_port": 443,
       "tag": "outage-afad3ee467d5eee2",
@@ -90,33 +109,6 @@
     },
     {
       "network": "tcp",
-      "server": "104.20.6.134",
-      "server_port": 2096,
-      "tag": "outage-895e634facaceaa0",
-      "tls": {
-        "enabled": true,
-        "server_name": "4dcb0d80784f3081.hozheen.ir"
-      },
-      "transport": {
-        "headers": {
-          "Host": "4dcb0d80784f3081.hozheen.ir"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "ad356e93-cc14-417d-9f4e-32376d03f5b7"
-    },
-    {
-      "network": "tcp",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "tag": "outage-787862aee326432a",
-      "type": "vless",
-      "uuid": "b2f6aa3a-2550-4a1c-b2c0-1c94b1207217"
-    },
-    {
-      "network": "tcp",
       "server": "104.18.94.107",
       "server_port": 443,
       "tag": "outage-c6a9bb964be8a66c",
@@ -133,25 +125,6 @@
       },
       "type": "vless",
       "uuid": "54a84681-99f5-4cff-b42a-832746b0877d"
-    },
-    {
-      "network": "tcp",
-      "server": "104.26.14.111",
-      "server_port": 8443,
-      "tag": "outage-7ed155ed26c82a9a",
-      "tls": {
-        "enabled": true,
-        "server_name": "lfk45ky1.zibayeman.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "lfk45ky1.zibayeman.com"
-        },
-        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "75689fde-9424-4005-aece-5718bb202b8a"
     },
     {
       "network": "tcp",
@@ -345,14 +318,12 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-9badb9ecf992f720",
         "outage-afad3ee467d5eee2",
         "outage-9ab3fae388f38dc1",
         "outage-e8da0612301feb7b",
         "outage-5c78d90c9be5ddf7",
-        "outage-895e634facaceaa0",
-        "outage-787862aee326432a",
         "outage-c6a9bb964be8a66c",
-        "outage-7ed155ed26c82a9a",
         "outage-98eb1c56071271ef",
         "outage-cff52467e47dac01",
         "outage-d00b915df455babd",

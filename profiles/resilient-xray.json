@@ -24,6 +24,30 @@
   },
   "outbounds": [
     {
+      "protocol": "trojan",
+      "settings": {
+        "servers": [
+          {
+            "address": "172.67.180.92",
+            "password": "humanity",
+            "port": 443
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "www.multiplydose.com"
+        },
+        "wsSettings": {
+          "path": "/assignment"
+        }
+      },
+      "tag": "resilient-9badb9ecf992f720"
+    },
+    {
       "protocol": "vless",
       "settings": {
         "vnext": [
@@ -172,57 +196,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "104.20.6.134",
-            "port": 2096,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "ad356e93-cc14-417d-9f4e-32376d03f5b7"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "4dcb0d80784f3081.hozheen.ir"
-        },
-        "wsSettings": {
-          "path": "/ws"
-        }
-      },
-      "tag": "resilient-895e634facaceaa0"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "188.114.97.6",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "b2f6aa3a-2550-4a1c-b2c0-1c94b1207217"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-787862aee326432a"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "104.18.94.107",
             "port": 443,
             "users": [
@@ -246,35 +219,6 @@
         }
       },
       "tag": "resilient-c6a9bb964be8a66c"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "104.26.14.111",
-            "port": 8443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "75689fde-9424-4005-aece-5718bb202b8a"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "lfk45ky1.zibayeman.com"
-        },
-        "wsSettings": {
-          "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560"
-        }
-      },
-      "tag": "resilient-7ed155ed26c82a9a"
     },
     {
       "protocol": "trojan",
@@ -412,6 +356,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "149.7.16.145",
+            "port": 52014,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "serverName": "cloudflare.com",
+          "shortId": "d4b7e8c1a9f2b3e5"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-7ead7ad6a66fc71a"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "87.82.61.124",
             "port": 52014,
             "users": [
@@ -436,6 +409,35 @@
         "security": "reality"
       },
       "tag": "resilient-8a2e797946925ede"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.99.190.54",
+            "port": 52014,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "random",
+          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "serverName": "cloudflare.com",
+          "shortId": "d4b7e8c1a9f2b3e5"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-7189b867cc1786ba"
     },
     {
       "protocol": "vless",
@@ -509,6 +511,28 @@
         }
       },
       "tag": "resilient-7093dbd89280ab6b"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "13.36.190.99",
+            "port": 22222,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-4b9d7275a65aeb92"
     },
     {
       "protocol": "vless",
@@ -645,6 +669,35 @@
         }
       },
       "tag": "resilient-ce9adb14aeaec778"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "179.254.166.8",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "ae63fc82-33cf-4e57-abf1-431067ee54ff"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "grpcSettings": {
+          "serviceName": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+        },
+        "network": "grpc",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "rankbackoff.cleanfoodshop.org"
+        }
+      },
+      "tag": "resilient-f5f7b90be1369a82"
     },
     {
       "protocol": "vless",
@@ -987,35 +1040,6 @@
       "settings": {
         "vnext": [
           {
-            "address": "217.216.242.7",
-            "port": 52014,
-            "users": [
-              {
-                "encryption": "none",
-                "flow": "xtls-rprx-vision",
-                "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "realitySettings": {
-          "fingerprint": "chrome",
-          "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "serverName": "cloudflare.com",
-          "shortId": "d4b7e8c1a9f2b3e5"
-        },
-        "security": "reality"
-      },
-      "tag": "resilient-07999cd76ad592ef"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
             "address": "82.153.62.25",
             "port": 52014,
             "users": [
@@ -1060,6 +1084,35 @@
         }
       },
       "tag": "resilient-4d955bd6176eedf2"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "132.243.163.125",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "flow": "xtls-rprx-vision",
+                "id": "4201786b-d99b-4147-a5f0-20d47acddb81"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "realitySettings": {
+          "fingerprint": "chrome",
+          "publicKey": "MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw",
+          "serverName": "4935e4t.de25.h1clayd.click",
+          "shortId": "6976d670818644cc"
+        },
+        "security": "reality"
+      },
+      "tag": "resilient-48baa54e33ca2a9d"
     },
     {
       "protocol": "vless",
