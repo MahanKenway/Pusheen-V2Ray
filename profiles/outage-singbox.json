@@ -117,6 +117,25 @@
     },
     {
       "network": "tcp",
+      "server": "104.18.94.107",
+      "server_port": 443,
+      "tag": "outage-c6a9bb964be8a66c",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d"
+    },
+    {
+      "network": "tcp",
       "server": "104.26.14.111",
       "server_port": 8443,
       "tag": "outage-7ed155ed26c82a9a",
@@ -211,33 +230,6 @@
       "uuid": "fd609c20-40c8-4ac8-a294-28f8a40bc6ad"
     },
     {
-      "network": "tcp",
-      "server": "15.224.194.155",
-      "server_port": 22223,
-      "tag": "outage-610866b4e2f37881",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "network": "tcp",
-      "server": "5.9.117.252",
-      "server_port": 4433,
-      "tag": "outage-524bb3b4186ad06e",
-      "tls": {
-        "enabled": true,
-        "server_name": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev"
-        },
-        "path": "/@Marisa_kristi",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "ef286b0e-21ed-4e2b-9110-e2ddc7627892"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "server": "196.198.111.190",
@@ -278,6 +270,18 @@
         },
         "path": "/",
         "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0",
+      "server": "43.156.36.253",
+      "server_port": 443,
+      "tag": "outage-759cf8e8fafc7e59",
+      "tls": {
+        "enabled": true,
+        "server_name": "43.156.36.253"
       },
       "type": "trojan"
     },
@@ -347,16 +351,16 @@
         "outage-5c78d90c9be5ddf7",
         "outage-895e634facaceaa0",
         "outage-787862aee326432a",
+        "outage-c6a9bb964be8a66c",
         "outage-7ed155ed26c82a9a",
         "outage-98eb1c56071271ef",
         "outage-cff52467e47dac01",
         "outage-d00b915df455babd",
         "outage-5e0124442846f174",
-        "outage-610866b4e2f37881",
-        "outage-524bb3b4186ad06e",
         "outage-9bc132538e4ad456",
         "outage-4d955bd6176eedf2",
         "outage-a4d13bb101d54de2",
+        "outage-759cf8e8fafc7e59",
         "outage-d2cd44e0e0de6840",
         "outage-f11ef634f0cb097e",
         "outage-269653f0aa661197",
