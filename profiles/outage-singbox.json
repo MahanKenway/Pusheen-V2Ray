@@ -14,6 +14,25 @@
   "outbounds": [
     {
       "network": "tcp",
+      "server": "162.159.38.119",
+      "server_port": 443,
+      "tag": "outage-5ea2229d69273ba8",
+      "tls": {
+        "enabled": true,
+        "server_name": "vod.ensf.top"
+      },
+      "transport": {
+        "headers": {
+          "Host": "vod.ensf.top"
+        },
+        "path": "/api/v1/irc",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "e911c552-3a98-41e0-b5fb-0dd3879887b7"
+    },
+    {
+      "network": "tcp",
       "server": "104.17.3.81",
       "server_port": 443,
       "tag": "outage-4099b3d959a7ac61",
@@ -294,25 +313,6 @@
       "uuid": "9dd9257b-60a9-4f6d-82e8-a24674aa1f86"
     },
     {
-      "network": "tcp",
-      "server": "185.125.50.21",
-      "server_port": 2096,
-      "tag": "outage-ea410f56199015c1",
-      "tls": {
-        "enabled": true,
-        "server_name": "st3b6e5.rumedia-cdn.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "st3b6e5.rumedia-cdn.com"
-        },
-        "path": "/cdn/v3/live",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "server": "196.198.111.190",
@@ -385,6 +385,7 @@
       "interrupt_exist_connections": false,
       "interval": "10m",
       "outbounds": [
+        "outage-5ea2229d69273ba8",
         "outage-4099b3d959a7ac61",
         "outage-ffae182cd6820c2f",
         "outage-9badb9ecf992f720",
@@ -400,7 +401,6 @@
         "outage-cff52467e47dac01",
         "outage-5e0124442846f174",
         "outage-6fa64f600a1a793b",
-        "outage-ea410f56199015c1",
         "outage-9bc132538e4ad456",
         "outage-759cf8e8fafc7e59",
         "outage-d2cd44e0e0de6840",
