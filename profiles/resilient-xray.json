@@ -589,6 +589,35 @@
       "settings": {
         "vnext": [
           {
+            "address": "data.plumstatic.com",
+            "port": 443,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "ws",
+        "security": "tls",
+        "tlsSettings": {
+          "allowInsecure": false,
+          "serverName": "data.plumstatic.com"
+        },
+        "wsSettings": {
+          "path": "/ws?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET"
+        }
+      },
+      "tag": "resilient-46162185fdd360da"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "aws36-dec3.ir-learn.com",
             "port": 443,
             "users": [
@@ -755,6 +784,50 @@
       "settings": {
         "vnext": [
           {
+            "address": "35.181.236.156",
+            "port": 22224,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-e25622b08b56e8d8"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "13.37.161.55",
+            "port": 22223,
+            "users": [
+              {
+                "encryption": "none",
+                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none"
+      },
+      "tag": "resilient-898314fbb6da9559"
+    },
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
             "address": "dl.bluemusic.us.ci",
             "port": 443,
             "users": [
@@ -829,28 +902,6 @@
         "security": "none"
       },
       "tag": "resilient-4b9d7275a65aeb92"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "3.10.41.235",
-            "port": 22223,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none"
-      },
-      "tag": "resilient-62876a8105dc4b1c"
     },
     {
       "protocol": "vless",
@@ -1031,7 +1082,7 @@
       "settings": {
         "vnext": [
           {
-            "address": "79.127.141.110",
+            "address": "62.93.166.132",
             "port": 52014,
             "users": [
               {
@@ -1046,43 +1097,14 @@
       "streamSettings": {
         "network": "tcp",
         "realitySettings": {
-          "fingerprint": "chrome",
+          "fingerprint": "random",
           "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "serverName": "cloudflare.com",
           "shortId": "d4b7e8c1a9f2b3e5"
         },
         "security": "reality"
       },
-      "tag": "resilient-83f941bda1108c54"
-    },
-    {
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "63.33.112.153",
-            "port": 443,
-            "users": [
-              {
-                "encryption": "none",
-                "id": "3ef6bee2-dfba-4f2f-8248-885178ac17e4"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "aws95-03d6.ir-learn.com"
-        },
-        "wsSettings": {
-          "path": "/Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv"
-        }
-      },
-      "tag": "resilient-d4885508520bf66e"
+      "tag": "resilient-534419c6fcab6162"
     },
     {
       "protocol": "vless",
@@ -1268,51 +1290,6 @@
         }
       },
       "tag": "resilient-d2cd44e0e0de6840"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "trj.thugiping.com",
-            "password": "e0e09a65-9868-43de-9265-0af95e8b4dd8",
-            "port": 443
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "grmtrj.thugiping.com"
-        },
-        "wsSettings": {
-          "path": "/"
-        }
-      },
-      "tag": "resilient-f11ef634f0cb097e"
-    },
-    {
-      "protocol": "trojan",
-      "settings": {
-        "servers": [
-          {
-            "address": "6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir",
-            "password": "mI7wiFfe88IJluAcsjrTeA",
-            "port": 4075
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "tls",
-        "tlsSettings": {
-          "allowInsecure": false,
-          "serverName": "e2295065d9dfa0c4.valfena.ir"
-        }
-      },
-      "tag": "resilient-b71a1d5a77119ded"
     },
     {
       "protocol": "blackhole",
