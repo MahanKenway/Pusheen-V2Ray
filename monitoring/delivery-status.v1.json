@@ -2,7 +2,7 @@
   "gateway": "https://pusheen-feed-gateway.mahankenway.workers.dev",
   "measurements": [
     {
-      "measurement_id": "2sdHbO7iT8amt6EHo00021mNp",
+      "measurement_id": "2G0U5DWK0iLxNdXKQ00021mVX",
       "path": "/health",
       "requested_locations": [
         "IR",
@@ -16,34 +16,34 @@
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 372
+          "total_ms": 422
         },
         {
           "country": "DE",
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 136
+          "total_ms": 155
         },
         {
           "country": "SG",
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 267
+          "total_ms": 279
         },
         {
           "country": "US",
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 214
+          "total_ms": 341
         }
       ],
       "target": "health"
     },
     {
-      "measurement_id": "2ANvKHf3kggrV4mbQ00021mNp",
+      "measurement_id": "2CDcvuxhSfWjYeMi800021mVX",
       "path": "/outage.txt",
       "requested_locations": [
         "IR",
@@ -54,10 +54,10 @@
       "results": [
         {
           "country": "IR",
-          "failure_source": "target",
-          "http_status": null,
-          "status": "failed",
-          "total_ms": 30000
+          "failure_source": null,
+          "http_status": 200,
+          "status": "finished",
+          "total_ms": 430
         },
         {
           "country": "DE",
@@ -71,14 +71,14 @@
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 341
+          "total_ms": 458
         },
         {
           "country": "US",
           "failure_source": null,
           "http_status": 200,
           "status": "finished",
-          "total_ms": 214
+          "total_ms": 211
         }
       ],
       "target": "outage_feed"
@@ -87,11 +87,11 @@
   "schema_version": 1,
   "scope": "public Gateway delivery only; proxy endpoints inside feeds are never measured",
   "summary": {
-    "failed_probe_count": 1,
+    "failed_probe_count": 0,
     "gateway_5xx_streak": 0,
-    "iran_delivery": "failed_from_sampled_probe",
+    "iran_delivery": "reachable_from_sampled_probe",
     "sampled_probe_count": 8,
-    "successful_http_200_count": 7
+    "successful_http_200_count": 8
   },
-  "updated_at": "2026-12-30T08:30:05.731623+00:00"
+  "updated_at": "2026-12-30T16:27:06.884686+00:00"
 }
