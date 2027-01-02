@@ -33,6 +33,25 @@
     },
     {
       "network": "tcp",
+      "server": "172.66.40.229",
+      "server_port": 2096,
+      "tag": "outage-f40ca08540697a76",
+      "tls": {
+        "enabled": true,
+        "server_name": "freenettunneling.sahanwickraramasinghe.tech"
+      },
+      "transport": {
+        "headers": {
+          "Host": "freenettunneling.sahanwickraramasinghe.tech"
+        },
+        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "4574ff5c-01b6-4eb2-a32a-aaaef69a3d62"
+    },
+    {
+      "network": "tcp",
       "password": "MiTiVPN",
       "server": "140.248.185.253",
       "server_port": 443,
@@ -56,25 +75,6 @@
       "server": "167.82.76.7",
       "server_port": 443,
       "tag": "outage-9bbe6c9ca4eeabdd",
-      "tls": {
-        "enabled": true,
-        "server_name": "ssl.fastly.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "ssl.fastly.com"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
-      "password": "MItIVPN",
-      "server": "199.232.78.160",
-      "server_port": 443,
-      "tag": "outage-157da63f53a29708",
       "tls": {
         "enabled": true,
         "server_name": "ssl.fastly.com"
@@ -122,6 +122,25 @@
           "Host": "firefox.com"
         },
         "path": "/",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "password": "MiTiVPN",
+      "server": "199.232.78.160",
+      "server_port": 443,
+      "tag": "outage-6f19ac71a5758e92",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssl.fastly.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "ssl.fastly.com"
+        },
+        "path": "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e1i@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN",
         "type": "ws"
       },
       "type": "trojan"
@@ -231,33 +250,6 @@
     },
     {
       "network": "tcp",
-      "server": "15.224.90.112",
-      "server_port": 22224,
-      "tag": "outage-dfda5e2b68ccd9a2",
-      "type": "vless",
-      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
-    },
-    {
-      "network": "tcp",
-      "password": "MiTiVPN",
-      "server": "151.101.56.255",
-      "server_port": 443,
-      "tag": "outage-690bfcc419610ada",
-      "tls": {
-        "enabled": true,
-        "server_name": "ssl.fastly.com"
-      },
-      "transport": {
-        "headers": {
-          "Host": "ssl.fastly.com"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
-      "network": "tcp",
       "server": "51.44.140.49",
       "server_port": 22222,
       "tag": "outage-e42a62c3dbafcfd3",
@@ -269,6 +261,14 @@
       "server": "15.188.158.67",
       "server_port": 22222,
       "tag": "outage-497b42dbb0824790",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "network": "tcp",
+      "server": "51.44.140.49",
+      "server_port": 22223,
+      "tag": "outage-21c28c5622132e8b",
       "type": "vless",
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
     },
@@ -293,6 +293,41 @@
     },
     {
       "network": "tcp",
+      "password": "MiTIVPN",
+      "server": "151.101.56.7",
+      "server_port": 443,
+      "tag": "outage-9dd20ff50621270f",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssl.fastly.com"
+      },
+      "transport": {
+        "headers": {
+          "Host": "ssl.fastly.com"
+        },
+        "path": "/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/D-e2@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
+      "network": "tcp",
+      "server": "51.45.21.28",
+      "server_port": 22224,
+      "tag": "outage-ffae22104ba41e5f",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "network": "tcp",
+      "server": "51.45.21.28",
+      "server_port": 22222,
+      "tag": "outage-4b04378854283af9",
+      "type": "vless",
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e"
+    },
+    {
+      "network": "tcp",
       "server": "5.61.28.51",
       "server_port": 443,
       "tag": "outage-b726eaa63de1982c",
@@ -309,22 +344,25 @@
       "interval": "10m",
       "outbounds": [
         "outage-120e42ffe1f02a6e",
+        "outage-f40ca08540697a76",
         "outage-c2821b93131f8697",
         "outage-9bbe6c9ca4eeabdd",
-        "outage-157da63f53a29708",
         "outage-afdba80c54134900",
         "outage-af27a0d50fbb5354",
+        "outage-6f19ac71a5758e92",
         "outage-1d3545a41d466938",
         "outage-051a4f6e1e59b6b0",
         "outage-009b3b95237c473e",
         "outage-51b9664e14ef2a8f",
         "outage-9eba39d6bf44310e",
         "outage-6694681208fd33d9",
-        "outage-dfda5e2b68ccd9a2",
-        "outage-690bfcc419610ada",
         "outage-e42a62c3dbafcfd3",
         "outage-497b42dbb0824790",
+        "outage-21c28c5622132e8b",
         "outage-ac056ad0cbc1381d",
+        "outage-9dd20ff50621270f",
+        "outage-ffae22104ba41e5f",
+        "outage-4b04378854283af9",
         "outage-b726eaa63de1982c"
       ],
       "tag": "outage-auto",
